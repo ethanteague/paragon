@@ -42,6 +42,22 @@ export const caseStudies: CaseStudy[] = [
     more: { href: '/work/va-gov', label: 'Read the full VA.gov case study' },
   },
   {
+    slug: 'court-forms',
+    name: 'Court PDF forms',
+    kind: 'Our own study, with AI',
+    title: '7,489 court PDFs checked, and ten forms repaired as a test',
+    problem:
+      'Courts post thousands of forms that people must fill in. A screen reader can only say what to type if each field has a name.',
+    work: [
+      'Checked 7,489 public PDFs of 14 courts with our own scripts',
+      'Found 4,252 forms with at least one unnamed field, out of 5,157 fillable forms',
+      'Repaired ten forms as a test, and AI drafted the field names',
+    ],
+    result:
+      'All ten forms pass the PDF/UA-1 accessibility check, blank and filled in. They look the same as before.',
+    more: { href: '/pdf-forms', label: 'See how we repair forms' },
+  },
+  {
     slug: 'state-courts',
     name: 'A state court system',
     kind: 'State government',
@@ -57,6 +73,21 @@ export const caseStudies: CaseStudy[] = [
       'Staff keep publishing while updates go out in small, regular releases.',
   },
   {
+    slug: 'state-parks',
+    name: 'A state parks system',
+    kind: 'State government',
+    title: 'Three old sources moved into one Drupal site',
+    problem:
+      'Park pages lived in an old .NET system, a WordPress blog and a PDF archive.',
+    work: [
+      'Wrote the migration plan and matched every old field to a new one',
+      'Built automatic migrations for all three sources',
+      'Compared the moved content with the old site and the mobile app',
+    ],
+    result:
+      'Parks, historic sites, campgrounds, golf courses and marinas now share one content model.',
+  },
+  {
     slug: 'state-agencies',
     name: 'State agency websites',
     kind: 'State government',
@@ -70,6 +101,21 @@ export const caseStudies: CaseStudy[] = [
     ],
     result:
       'The agencies now share one codebase, so a fix for one site helps the others.',
+  },
+  {
+    slug: 'medical-products',
+    name: 'A medical products company',
+    kind: 'Healthcare',
+    title: 'A compliance portal and an online store on Drupal 11',
+    problem:
+      'The company needed records that it can keep for years, and a store where its customers order online.',
+    work: [
+      'Built the compliance portal from nothing in four months',
+      'Support the store, with card payments, accounting and single sign-on',
+      'Added automatic browser tests to the releases',
+    ],
+    result:
+      'The portal has charts, bulk CSV imports and a manual inside the app.',
   },
   {
     slug: 'research-labs',

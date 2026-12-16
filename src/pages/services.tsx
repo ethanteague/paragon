@@ -1,3 +1,5 @@
+import Link from 'next/link';
+
 import {
   Block,
   Bullets,
@@ -10,15 +12,15 @@ import { serviceGroups, tools } from '../content/services';
 const Services = () => (
   <Shell
     title="Services | Paragon Software Solutions"
-    description="Drupal upgrades, yearly support, new sites, migrations, integrations, accessibility, search and hosting for public agencies, colleges and nonprofits."
+    description="AI assistants and agents, new Drupal 11 sites, upgrades, yearly support, migrations, integrations, accessibility and hosting."
   >
     <Block className="pt-20 pb-4">
       <h1 className="max-w-3xl text-4xl md:text-5xl font-semibold tracking-tight text-slate-900 leading-tight">
-        Everything we do for a Drupal site
+        What we can do for you
       </h1>
       <p className="mt-6 max-w-2xl text-lg text-slate-600 leading-relaxed">
         We take full projects and small jobs. A first job can be one upgrade,
-        one broken import or one form that a screen reader can&apos;t use.
+        one AI test on your own content or one broken import.
       </p>
     </Block>
 
@@ -28,6 +30,15 @@ const Services = () => (
           <div key={g.title}>
             <h2 className="text-xl font-semibold text-slate-900">{g.title}</h2>
             <Bullets items={g.items} />
+            {g.title === 'AI' && (
+              <p className="mt-3">
+                <Link href="/ai">
+                  <a className="font-medium text-primary-700 underline underline-offset-4">
+                    More about AI
+                  </a>
+                </Link>
+              </p>
+            )}
           </div>
         ))}
       </div>

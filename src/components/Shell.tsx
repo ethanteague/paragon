@@ -12,6 +12,7 @@ export const PHONE_HREF = 'tel:9419151811';
 
 const nav = [
   { href: '/drupal-10', label: 'Drupal 10 to 11' },
+  { href: '/ai', label: 'AI' },
   { href: '/services', label: 'Services' },
   { href: '/work', label: 'Work' },
   { href: '/pdf-forms', label: 'PDF forms' },

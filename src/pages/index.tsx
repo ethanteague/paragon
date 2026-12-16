@@ -6,8 +6,16 @@ import { caseStudies } from '../content/work';
 
 const services = [
   [
+    'AI assistants and search',
+    'Visitors ask in their own words, and the answer comes from your own pages.',
+  ],
+  [
+    'AI for repeat work',
+    'Agents that read documents, check content and draft text for your staff to approve.',
+  ],
+  [
     'Upgrades to Drupal 11',
-    'From Drupal 7, 8, 9 or 10, in your own code and on your own hosting.',
+    'From any older version, in your own code and on your own hosting.',
   ],
   ['Yearly support', 'Security updates and fixes for one flat price.'],
   [
@@ -16,7 +24,7 @@ const services = [
   ],
   [
     'Migrations',
-    'Content from Drupal, WordPress, SharePoint, plain HTML and custom systems.',
+    'Content from Drupal, WordPress, SharePoint, .NET and plain HTML.',
   ],
   [
     'Connections to other systems',
@@ -24,14 +32,14 @@ const services = [
   ],
   [
     'Accessibility',
-    'Fixes for pages, templates and fillable PDF forms, to WCAG 2.1 AA.',
+    'Fixes for pages, templates and fillable PDF forms, to WCAG AA.',
   ],
 ];
 
 const Index = () => (
   <Shell
-    title="Paragon Software Solutions | Drupal upgrades and support"
-    description="We move Drupal sites to Drupal 11 and support them for a flat yearly price, for colleges, nonprofits and public agencies."
+    title="Paragon Software Solutions | Drupal and AI for public websites"
+    description="We move Drupal sites to Drupal 11, support them for a flat yearly price, and add AI that answers from your own content."
   >
     <Block className="pt-20 pb-20">
       <h1 className="max-w-4xl text-4xl md:text-5xl font-semibold tracking-tight text-slate-900 leading-tight">
@@ -46,6 +54,11 @@ const Index = () => (
         <Link href="/drupal-10">
           <a className="rounded bg-slate-900 px-5 py-3 font-medium text-white hover:bg-slate-700">
             Drupal 10 to 11
+          </a>
+        </Link>
+        <Link href="/ai">
+          <a className="rounded border border-slate-300 px-5 py-3 font-medium text-slate-900 hover:border-slate-900">
+            AI for your site
           </a>
         </Link>
         <Link href="/work">
