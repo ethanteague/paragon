@@ -40,7 +40,7 @@ const Work = () => (
               {c.more && (
                 <p className="mt-4">
                   <Link href={c.more.href}>
-                    <a className="font-medium text-teal-800 underline underline-offset-4">
+                    <a className="font-medium text-primary-700 underline underline-offset-4">
                       {c.more.label}
                     </a>
                   </Link>

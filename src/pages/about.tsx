@@ -52,7 +52,7 @@ const About = () => (
         support, design and development, May 2026 to June 2029.{' '}
         <a
           href={MTC_URL}
-          className="font-medium text-teal-800 underline underline-offset-4"
+          className="font-medium text-primary-700 underline underline-offset-4"
         >
           See the approval
         </a>

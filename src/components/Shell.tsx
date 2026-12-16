@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { useRouter } from 'next/router';
 
 import { Meta } from '../layout/Meta';
+import { Logo } from './Logo';
 
 export const EMAIL = 'ethan.teague@paragonsoftwareservice.com';
 export const PHONE = '(941) 915-1811';
@@ -15,6 +16,7 @@ const nav = [
   { href: '/work', label: 'Work' },
   { href: '/pdf-forms', label: 'PDF forms' },
   { href: '/about', label: 'About' },
+  { href: '/contact', label: 'Contact' },
 ];
 
 type ShellProps = {
@@ -38,8 +40,8 @@ export const Shell = ({ title, description, children }: ShellProps) => {
       <header className="border-b border-slate-200">
         <div className="mx-auto max-w-5xl px-6 py-5 flex flex-wrap items-center justify-between gap-4">
           <Link href="/">
-            <a className="text-lg font-semibold tracking-tight text-slate-900">
-              Paragon Software Solutions
+            <a>
+              <Logo />
             </a>
           </Link>
           <nav aria-label="Main">
@@ -60,14 +62,6 @@ export const Shell = ({ title, description, children }: ShellProps) => {
                   </Link>
                 </li>
               ))}
-              <li>
-                <a
-                  href={`mailto:${EMAIL}`}
-                  className="text-teal-800 font-medium hover:underline"
-                >
-                  Contact
-                </a>
-              </li>
             </ul>
           </nav>
         </div>
@@ -83,8 +77,7 @@ export const Shell = ({ title, description, children }: ShellProps) => {
             <p className="font-medium text-slate-900">
               Paragon Software Solutions, LLC
             </p>
-            <p>9073 Bernini Place</p>
-            <p>Sarasota, FL 34240</p>
+            <p>Sarasota, Florida</p>
           </div>
           <div>
             <p>
@@ -153,12 +146,11 @@ export const ContactBand = ({ heading }: { heading: string }) => (
         {heading}
       </h2>
       <div className="flex flex-wrap gap-3">
-        <a
-          href={`mailto:${EMAIL}`}
-          className="inline-block rounded bg-white px-5 py-3 font-medium text-slate-900 hover:bg-slate-200"
-        >
-          Email Ethan
-        </a>
+        <Link href="/contact">
+          <a className="inline-block rounded bg-white px-5 py-3 font-medium text-slate-900 hover:bg-slate-200">
+            Contact Ethan
+          </a>
+        </Link>
         <a
           href={PHONE_HREF}
           className="inline-block rounded border border-slate-500 px-5 py-3 font-medium text-white hover:border-white"

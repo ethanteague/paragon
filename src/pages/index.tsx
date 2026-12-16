@@ -1,30 +1,30 @@
-import Link from 'next/link';
+import Link from "next/link";
 
-import { Block, ContactBand, Heading, Shell } from '../components/Shell';
-import { MTC_URL } from '../content/approvals';
-import { caseStudies } from '../content/work';
+import { Block, ContactBand, Heading, Shell } from "../components/Shell";
+import { MTC_URL } from "../content/approvals";
+import { caseStudies } from "../content/work";
 
 const services = [
   [
-    'Upgrades to Drupal 11',
-    'From Drupal 7, 8, 9 or 10, in your own code and on your own hosting.',
+    "Upgrades to Drupal 11",
+    "From Drupal 7, 8, 9 or 10, in your own code and on your own hosting.",
   ],
-  ['Yearly support', 'Security updates and fixes for one flat price.'],
+  ["Yearly support", "Security updates and fixes for one flat price."],
   [
-    'New sites and custom work',
-    'Content types, editor tools and modules that fit how your team works.',
-  ],
-  [
-    'Migrations',
-    'Content from Drupal, WordPress, SharePoint, plain HTML and custom systems.',
+    "New sites and custom work",
+    "Content types, editor tools and modules that fit how your team works.",
   ],
   [
-    'Connections to other systems',
-    'Single sign-on, online stores, payments and scheduled data imports.',
+    "Migrations",
+    "Content from Drupal, WordPress, SharePoint, plain HTML and custom systems.",
   ],
   [
-    'Accessibility',
-    'Fixes for pages, templates and fillable PDF forms, to WCAG 2.1 AA.',
+    "Connections to other systems",
+    "Single sign-on, online stores, payments and scheduled data imports.",
+  ],
+  [
+    "Accessibility",
+    "Fixes for pages, templates and fillable PDF forms, to WCAG 2.1 AA.",
   ],
 ];
 
@@ -68,7 +68,7 @@ const Index = () => (
       </div>
       <p className="mt-10">
         <Link href="/services">
-          <a className="font-medium text-teal-800 underline underline-offset-4">
+          <a className="font-medium text-primary-700 underline underline-offset-4">
             Everything we do
           </a>
         </Link>
@@ -97,10 +97,10 @@ const Index = () => (
       <p className="mt-8 max-w-2xl text-slate-700">
         In May 2026, the Metropolitan Transportation Commission of the San
         Francisco Bay Area approved Paragon as one of 18 firms for its website
-        support list, through June 2029.{' '}
+        support list, through June 2029.{" "}
         <a
           href={MTC_URL}
-          className="font-medium text-teal-800 underline underline-offset-4"
+          className="font-medium text-primary-700 underline underline-offset-4"
         >
           See the approval
         </a>
