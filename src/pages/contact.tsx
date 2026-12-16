@@ -1,4 +1,4 @@
-import { CopyButton } from "../components/CopyButton";
+import { CopyButton } from '../components/CopyButton';
 import {
   Block,
   EMAIL,
@@ -6,12 +6,12 @@ import {
   PHONE,
   PHONE_HREF,
   Shell,
-} from "../components/Shell";
+} from '../components/Shell';
 
 const send = [
-  ["A website", "Your web address, who hosts it and what you need."],
-  ["PDF forms", "A link to the page that has your forms."],
-  ["A bid or a quote", "The scope, the due date and where to send the answer."],
+  ['A website', 'Your web address, who hosts it and what you need.'],
+  ['PDF forms', 'A link to the page that has your forms.'],
+  ['A bid or a quote', 'The scope, the due date and where to send the answer.'],
 ];
 
 const Contact = () => (
@@ -34,14 +34,14 @@ const Contact = () => (
         <CopyButton text={EMAIL} label="Copy the address" />
       </div>
       <p className="mt-6 text-slate-700">
-        You can also{" "}
+        You can also{' '}
         <a
           href={`mailto:${EMAIL}`}
           className="font-medium text-primary-700 underline underline-offset-4"
         >
           open your mail app
-        </a>{" "}
-        or call{" "}
+        </a>{' '}
+        or call{' '}
         <a
           href={PHONE_HREF}
           className="whitespace-nowrap font-medium text-primary-700 underline underline-offset-4"
