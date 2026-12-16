@@ -1,230 +1,96 @@
-import Link from 'next/link';
+import { Block, ContactBand, Heading, Shell } from '../components/Shell';
+import { MTC_URL } from '../content/approvals';
 
-import { Button } from '../button/Button';
-import { Meta } from '../layout/Meta';
-import { Section } from '../layout/Section';
-import { Footer } from '../templates/Footer';
-import { Header } from '../templates/Header';
-import { AppConfig } from '../utils/AppConfig';
+const naics = [
+  ['541511', 'Custom Computer Programming Services'],
+  ['541512', 'Computer Systems Design Services'],
+  ['541513', 'Computer Facilities Management Services'],
+  ['541519', 'Other Computer Related Services'],
+];
+
+const company = [
+  ['Legal name', 'Paragon Software Solutions, LLC'],
+  ['Location', 'Sarasota, Florida'],
+  ['UEI', 'QB7ANQTT7Y57'],
+  ['CAGE', '9BN04'],
+  ['Size', 'Small business, active in SAM.gov'],
+];
 
 const About = () => (
-  <div className="antialiased text-gray-600">
-    <Meta title={AppConfig.title} description={AppConfig.description} />
-    <Header />
-    <Section>
-      <section className="py-2 xl:pt-24 xl:pb-28 bg-white">
-        <div className="container px-4 mx-auto">
-          <div className="flex flex-wrap -mx-4">
-            <div className="w-full px-4 mb-5 lg:mb-0">
-              <h1 className="inline-block py-px px-2 mb-4 text-xs leading-5 text-green-500 bg-green-100 font-medium uppercase rounded-9xl">
-                About us
-              </h1>
-              <h2 className="mb-5 text-3xl md:text-4xl text-coolGray-900 font-bold tracking-tighter">
-                Robust Multi-faceted Drupal solutions
-              </h2>
-              <ul className="pb-20">
-                <li className="inline-flex relative items-center py-2 px-4 w-full text-sm font-medium border-b border-gray-200 dark:focus:ring-gray-500 dark:focus:text-white">
-                  <svg
-                    aria-hidden="true"
-                    className="mr-2 w-4 h-4 fill-current"
-                    fill="currentColor"
-                    viewBox="0 0 20 20"
-                    xmlns="http://www.w3.org/2000/svg"
-                  >
-                    <path d="M5 4a1 1 0 00-2 0v7.268a2 2 0 000 3.464V16a1 1 0 102 0v-1.268a2 2 0 000-3.464V4zM11 4a1 1 0 10-2 0v1.268a2 2 0 000 3.464V16a1 1 0 102 0V8.732a2 2 0 000-3.464V4zM16 3a1 1 0 011 1v7.268a2 2 0 010 3.464V16a1 1 0 11-2 0v-1.268a2 2 0 010-3.464V4a1 1 0 011-1z"></path>
-                  </svg>
-                  New Drupal CMS creation
-                </li>
-                <li className="inline-flex relative items-center py-2 px-4 w-full text-sm font-medium border-b border-gray-200 dark:focus:ring-gray-500 dark:focus:text-white">
-                  <svg
-                    aria-hidden="true"
-                    className="mr-2 w-4 h-4 fill-current"
-                    fill="currentColor"
-                    viewBox="0 0 20 20"
-                    xmlns="http://www.w3.org/2000/svg"
-                  >
-                    <path d="M5 4a1 1 0 00-2 0v7.268a2 2 0 000 3.464V16a1 1 0 102 0v-1.268a2 2 0 000-3.464V4zM11 4a1 1 0 10-2 0v1.268a2 2 0 000 3.464V16a1 1 0 102 0V8.732a2 2 0 000-3.464V4zM16 3a1 1 0 011 1v7.268a2 2 0 010 3.464V16a1 1 0 11-2 0v-1.268a2 2 0 010-3.464V4a1 1 0 011-1z"></path>
-                  </svg>
-                  Decoupled cms implementation
-                </li>
-                <li className="inline-flex relative items-center py-2 px-4 w-full text-sm font-medium border-b border-gray-200 dark:focus:ring-gray-500 dark:focus:text-white">
-                  <svg
-                    aria-hidden="true"
-                    className="mr-2 w-4 h-4 fill-current"
-                    fill="currentColor"
-                    viewBox="0 0 20 20"
-                    xmlns="http://www.w3.org/2000/svg"
-                  >
-                    <path d="M5 4a1 1 0 00-2 0v7.268a2 2 0 000 3.464V16a1 1 0 102 0v-1.268a2 2 0 000-3.464V4zM11 4a1 1 0 10-2 0v1.268a2 2 0 000 3.464V16a1 1 0 102 0V8.732a2 2 0 000-3.464V4zM16 3a1 1 0 011 1v7.268a2 2 0 010 3.464V16a1 1 0 11-2 0v-1.268a2 2 0 010-3.464V4a1 1 0 011-1z"></path>
-                  </svg>
-                  Existing CMS management
-                </li>
-                <li className="inline-flex relative items-center py-2 px-4 w-full text-sm font-medium border-b border-gray-200 dark:focus:ring-gray-500 dark:focus:text-white">
-                  <svg
-                    aria-hidden="true"
-                    className="mr-2 w-4 h-4 fill-current"
-                    fill="currentColor"
-                    viewBox="0 0 20 20"
-                    xmlns="http://www.w3.org/2000/svg"
-                  >
-                    <path d="M5 4a1 1 0 00-2 0v7.268a2 2 0 000 3.464V16a1 1 0 102 0v-1.268a2 2 0 000-3.464V4zM11 4a1 1 0 10-2 0v1.268a2 2 0 000 3.464V16a1 1 0 102 0V8.732a2 2 0 000-3.464V4zM16 3a1 1 0 011 1v7.268a2 2 0 010 3.464V16a1 1 0 11-2 0v-1.268a2 2 0 010-3.464V4a1 1 0 011-1z"></path>
-                  </svg>
-                  Custom module creation
-                </li>
-                <li className="inline-flex relative items-center py-2 px-4 w-full text-sm font-medium border-b border-gray-200 dark:focus:ring-gray-500 dark:focus:text-white">
-                  <svg
-                    aria-hidden="true"
-                    className="mr-2 w-4 h-4 fill-current"
-                    fill="currentColor"
-                    viewBox="0 0 20 20"
-                    xmlns="http://www.w3.org/2000/svg"
-                  >
-                    <path d="M5 4a1 1 0 00-2 0v7.268a2 2 0 000 3.464V16a1 1 0 102 0v-1.268a2 2 0 000-3.464V4zM11 4a1 1 0 10-2 0v1.268a2 2 0 000 3.464V16a1 1 0 102 0V8.732a2 2 0 000-3.464V4zM16 3a1 1 0 011 1v7.268a2 2 0 010 3.464V16a1 1 0 11-2 0v-1.268a2 2 0 010-3.464V4a1 1 0 011-1z"></path>
-                  </svg>
-                  API and microservice integrations
-                </li>
-              </ul>
+  <Shell
+    title="About | Paragon Software Solutions"
+    description="Paragon Software Solutions is a small Drupal firm in Sarasota, Florida, registered in SAM.gov."
+  >
+    <Block className="pt-20 pb-12">
+      <h1 className="max-w-3xl text-4xl md:text-5xl font-semibold tracking-tight text-slate-900 leading-tight">
+        A small Drupal firm in Sarasota
+      </h1>
+      <div className="mt-8 max-w-2xl space-y-5 text-lg text-slate-700 leading-relaxed">
+        <p>
+          Ethan Teague started Paragon in 2022. He has worked with Drupal for 18
+          years. Before Paragon, he was a senior architect on the content system
+          of VA.gov. He has also worked on one federal members-only platform for
+          more than ten years.
+        </p>
+        <p>
+          Paragon works directly for public agencies, colleges and nonprofits.
+          We also work as a subcontractor to larger firms. Senior developers do
+          all of the work.
+        </p>
+        <p>
+          Our changes go through code review and tests before they reach your
+          live site. We also know how public agencies buy, review and release
+          software.
+        </p>
+      </div>
+    </Block>
 
-              <h2 className="mb-5 text-3xl md:text-4xl text-coolGray-900 font-bold tracking-tighter">
-                NAICS Codes
-              </h2>
-              <ul className="pb-20">
-                <li className="inline-flex relative items-center py-2 px-4 w-full text-sm font-medium border-b border-gray-200 dark:focus:ring-gray-500 dark:focus:text-white">
-                  <svg
-                    aria-hidden="true"
-                    className="mr-2 w-4 h-4 fill-current"
-                    fill="currentColor"
-                    viewBox="0 0 20 20"
-                    xmlns="http://www.w3.org/2000/svg"
-                  >
-                    <path
-                      fillRule="evenodd"
-                      d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-6-3a2 2 0 11-4 0 2 2 0 014 0zm-2 4a5 5 0 00-4.546 2.916A5.986 5.986 0 0010 16a5.986 5.986 0 004.546-2.084A5 5 0 0010 11z"
-                      clipRule="evenodd"
-                    ></path>
-                  </svg>
-                  519130 – Internet Publishing and Broadcasting and Web Search
-                  Portals
-                </li>
-                <li className="inline-flex relative items-center py-2 px-4 w-full text-sm font-medium border-b border-gray-200 dark:focus:ring-gray-500 dark:focus:text-white">
-                  <svg
-                    aria-hidden="true"
-                    className="mr-2 w-4 h-4 fill-current"
-                    fill="currentColor"
-                    viewBox="0 0 20 20"
-                    xmlns="http://www.w3.org/2000/svg"
-                  >
-                    <path
-                      fillRule="evenodd"
-                      d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-6-3a2 2 0 11-4 0 2 2 0 014 0zm-2 4a5 5 0 00-4.546 2.916A5.986 5.986 0 0010 16a5.986 5.986 0 004.546-2.084A5 5 0 0010 11z"
-                      clipRule="evenodd"
-                    ></path>
-                  </svg>
-                  541511 – Custom Computer Programming Services
-                </li>
-                <li className="inline-flex relative items-center py-2 px-4 w-full text-sm font-medium border-b border-gray-200 dark:focus:ring-gray-500 dark:focus:text-white">
-                  <svg
-                    aria-hidden="true"
-                    className="mr-2 w-4 h-4 fill-current"
-                    fill="currentColor"
-                    viewBox="0 0 20 20"
-                    xmlns="http://www.w3.org/2000/svg"
-                  >
-                    <path
-                      fillRule="evenodd"
-                      d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-6-3a2 2 0 11-4 0 2 2 0 014 0zm-2 4a5 5 0 00-4.546 2.916A5.986 5.986 0 0010 16a5.986 5.986 0 004.546-2.084A5 5 0 0010 11z"
-                      clipRule="evenodd"
-                    ></path>
-                  </svg>
-                  541512 – Computer Systems Design Services
-                </li>
-                <li className="inline-flex relative items-center py-2 px-4 w-full text-sm font-medium border-b border-gray-200 dark:focus:ring-gray-500 dark:focus:text-white">
-                  <svg
-                    aria-hidden="true"
-                    className="mr-2 w-4 h-4 fill-current"
-                    fill="currentColor"
-                    viewBox="0 0 20 20"
-                    xmlns="http://www.w3.org/2000/svg"
-                  >
-                    <path
-                      fillRule="evenodd"
-                      d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-6-3a2 2 0 11-4 0 2 2 0 014 0zm-2 4a5 5 0 00-4.546 2.916A5.986 5.986 0 0010 16a5.986 5.986 0 004.546-2.084A5 5 0 0010 11z"
-                      clipRule="evenodd"
-                    ></path>
-                  </svg>
-                  541513 – Computer Facilities Management Services
-                </li>
-                <li className="inline-flex relative items-center py-2 px-4 w-full text-sm font-medium border-b border-gray-200 dark:focus:ring-gray-500 dark:focus:text-white">
-                  <svg
-                    aria-hidden="true"
-                    className="mr-2 w-4 h-4 fill-current"
-                    fill="currentColor"
-                    viewBox="0 0 20 20"
-                    xmlns="http://www.w3.org/2000/svg"
-                  >
-                    <path
-                      fillRule="evenodd"
-                      d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-6-3a2 2 0 11-4 0 2 2 0 014 0zm-2 4a5 5 0 00-4.546 2.916A5.986 5.986 0 0010 16a5.986 5.986 0 004.546-2.084A5 5 0 0010 11z"
-                      clipRule="evenodd"
-                    ></path>
-                  </svg>
-                  541519 – Other Computer Related Services
-                </li>
-              </ul>
+    <Block className="pt-0" label="Approved vendor lists">
+      <Heading>Approved vendor lists</Heading>
+      <p className="mt-4 max-w-2xl text-slate-700 leading-relaxed">
+        Metropolitan Transportation Commission, San Francisco Bay Area. Website
+        support, design and development, May 2026 to June 2029.{' '}
+        <a
+          href={MTC_URL}
+          className="font-medium text-teal-800 underline underline-offset-4"
+        >
+          See the approval
+        </a>
+      </p>
+    </Block>
 
-              <h2 className="mb-5 text-3xl md:text-4xl text-coolGray-900 font-bold tracking-tighter">
-                Federal Contracting Information
-              </h2>
-              <ul>
-                <li className="inline-flex relative items-center py-2 px-4 w-full text-sm font-medium border-b border-gray-200 dark:focus:ring-gray-500 dark:focus:text-white">
-                  <svg
-                    aria-hidden="true"
-                    className="mr-2 w-4 h-4 fill-current"
-                    fill="currentColor"
-                    viewBox="0 0 20 20"
-                    xmlns="http://www.w3.org/2000/svg"
-                  >
-                    <path
-                      fillRule="evenodd"
-                      d="M5 3a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2V5a2 2 0 00-2-2H5zm0 2h10v7h-2l-1 2H8l-1-2H5V5z"
-                      clipRule="evenodd"
-                    ></path>
-                  </svg>
-                  UEI: QB7ANQTT7Y57
-                </li>
-                <li className="inline-flex relative items-center py-2 px-4 w-full text-sm font-medium border-b border-gray-200 dark:focus:ring-gray-500 dark:focus:text-white">
-                  <svg
-                    aria-hidden="true"
-                    className="mr-2 w-4 h-4 fill-current"
-                    fill="currentColor"
-                    viewBox="0 0 20 20"
-                    xmlns="http://www.w3.org/2000/svg"
-                  >
-                    <path
-                      fillRule="evenodd"
-                      d="M5 3a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2V5a2 2 0 00-2-2H5zm0 2h10v7h-2l-1 2H8l-1-2H5V5z"
-                      clipRule="evenodd"
-                    ></path>
-                  </svg>
-                  CAGE: 9BN04
-                </li>
-              </ul>
-            </div>
-          </div>
+    <Block
+      className="bg-slate-50 border-y border-slate-200"
+      label="Company details"
+    >
+      <div className="grid gap-12 md:grid-cols-2">
+        <div>
+          <Heading>Company details</Heading>
+          <dl className="mt-6 divide-y divide-slate-200 border-y border-slate-200">
+            {company.map(([name, text]) => (
+              <div key={name} className="py-3 grid grid-cols-3 gap-4">
+                <dt className="text-slate-600">{name}</dt>
+                <dd className="col-span-2 text-slate-900">{text}</dd>
+              </div>
+            ))}
+          </dl>
         </div>
-      </section>
-    </Section>
-    <Section yPadding="pt-2 pb-10">
-      {
-        <Link href="tel:9419151811">
-          <a className="flex flex-row justify-center">
-            <Button xl>Let&apos;s Talk</Button>
-          </a>
-        </Link>
-      }
-    </Section>
-    <Footer />
-  </div>
+        <div>
+          <Heading>NAICS codes</Heading>
+          <dl className="mt-6 divide-y divide-slate-200 border-y border-slate-200">
+            {naics.map(([code, name]) => (
+              <div key={code} className="py-3 grid grid-cols-4 gap-4">
+                <dt className="text-slate-900">{code}</dt>
+                <dd className="col-span-3 text-slate-700">{name}</dd>
+              </div>
+            ))}
+          </dl>
+        </div>
+      </div>
+    </Block>
+
+    <ContactBand heading="Need a capability statement or a quote? Ask by email." />
+  </Shell>
 );
 
 export default About;
