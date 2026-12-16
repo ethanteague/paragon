@@ -44,8 +44,8 @@ const PdfForms = () => (
       </h1>
       <p className="mt-6 max-w-2xl text-lg text-slate-600 leading-relaxed">
         Many court and agency forms have fields with no name, so a screen reader
-        can&apos;t say what to type there. We checked more than 5,000 public
-        court PDFs. Three out of four fillable forms had this problem.
+        can&apos;t say what to type there. We checked more than 7,000 public
+        court PDFs. Four out of five fillable forms had this problem.
       </p>
     </Block>
 
