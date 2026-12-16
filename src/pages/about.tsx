@@ -48,7 +48,7 @@ const company = [
 
 const About = () => (
   <Shell
-    title="About | Paragon Software Solutions"
+    title="About Paragon, a Drupal and AI firm in Sarasota, Florida"
     description="Paragon Software Solutions is a small Drupal and AI firm in Sarasota, Florida, registered in SAM.gov."
   >
     <Block className="pt-20 pb-12">

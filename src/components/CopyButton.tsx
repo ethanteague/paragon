@@ -22,7 +22,7 @@ export const CopyButton = ({ text, label }: CopyButtonProps) => {
       <button
         type="button"
         onClick={copy}
-        className="inline-block rounded bg-slate-900 px-5 py-3 font-medium text-white hover:bg-slate-700"
+        className="inline-block rounded border border-transparent bg-slate-900 px-5 py-3 font-medium text-white hover:bg-slate-700"
       >
         {label}
       </button>

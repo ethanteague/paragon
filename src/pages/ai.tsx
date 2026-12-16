@@ -1,5 +1,6 @@
 import Link from 'next/link';
 
+import { Questions } from '../components/Questions';
 import {
   Block,
   Bullets,
@@ -9,13 +10,24 @@ import {
   Steps,
 } from '../components/Shell';
 import { aiSafety, aiServices, aiSteps } from '../content/ai';
+import { aiQuestions } from '../content/questions';
 import { tools } from '../content/services';
+import { questions, service } from '../utils/schema';
 
 const aiTools = tools.find(([name]) => name === 'AI');
 
 const Ai = () => (
   <Shell
-    title="AI | Paragon Software Solutions"
+    title="AI assistants and agents for public websites | Paragon"
+    schema={[
+      service({
+        name: 'AI assistants and agents for public websites',
+        description:
+          'Help assistants, search, document reading and agents that use your own content.',
+        path: '/ai/',
+      }),
+      questions(aiQuestions),
+    ]}
     description="Help assistants, search, document reading and agents for public websites and the staff behind them, with answers from your own content."
   >
     <Block className="pt-20 pb-16">
@@ -81,11 +93,15 @@ const Ai = () => (
     </Block>
 
     <Block
-      className="bg-slate-50 border-t border-slate-200"
+      className="bg-slate-50 border-y border-slate-200"
       label="How a first project goes"
     >
       <Heading>How a first project goes</Heading>
       <Steps items={aiSteps} />
+    </Block>
+
+    <Block label="Questions">
+      <Questions items={aiQuestions} />
     </Block>
 
     <ContactBand heading="Which questions does your staff answer every day? Send us a few." />

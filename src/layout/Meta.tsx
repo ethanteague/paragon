@@ -3,15 +3,24 @@ import Head from 'next/head';
 import { useRouter } from 'next/router';
 
 import { AppConfig } from '../utils/AppConfig';
+import { organization } from '../utils/schema';
 
 type IMetaProps = {
   title: string;
   description: string;
-  canonical?: string;
+  schema?: object[];
+  noindex?: boolean;
 };
 
-const Meta = (props: IMetaProps) => {
-  const router = useRouter();
+const Meta = ({
+  title,
+  description,
+  schema = [],
+  noindex = false,
+}: IMetaProps) => {
+  const { pathname, basePath } = useRouter();
+  const canonical = `${AppConfig.url}${pathname === '/' ? '' : pathname}/`;
+  const graph = { '@context': 'https://schema.org', '@graph': [organization, ...schema] };
 
   return (
     <>
@@ -24,40 +33,56 @@ const Meta = (props: IMetaProps) => {
         />
         <link
           rel="apple-touch-icon"
-          href={`${router.basePath}/apple-touch-icon.png`}
+          href={`${basePath}/apple-touch-icon.png`}
           key="apple"
         />
         <link
           rel="icon"
           type="image/png"
           sizes="32x32"
-          href={`${router.basePath}/favicon-32x32.png`}
+          href={`${basePath}/favicon-32x32.png`}
           key="icon32"
         />
         <link
           rel="icon"
           type="image/png"
           sizes="16x16"
-          href={`${router.basePath}/favicon-16x16.png`}
+          href={`${basePath}/favicon-16x16.png`}
           key="icon16"
         />
-        <link
-          rel="icon"
-          href={`${router.basePath}/favicon.ico`}
-          key="favicon"
-        />
+        <link rel="icon" href={`${basePath}/favicon.ico`} key="favicon" />
+        {!noindex && (
+          <script
+            type="application/ld+json"
+            key="schema"
+            // Our own constants only, so there is no user input in this script.
+            // eslint-disable-next-line react/no-danger
+            dangerouslySetInnerHTML={{ __html: JSON.stringify(graph) }}
+          />
+        )}
       </Head>
       <NextSeo
-        title={props.title}
-        description={props.description}
-        canonical={props.canonical}
+        title={title}
+        description={description}
+        noindex={noindex}
+        canonical={noindex ? undefined : canonical}
         openGraph={{
-          title: props.title,
-          description: props.description,
-          url: props.canonical,
-          locale: AppConfig.locale,
+          type: 'website',
+          title,
+          description,
+          url: canonical,
+          locale: 'en_US',
           site_name: AppConfig.site_name,
+          images: [
+            {
+              url: `${AppConfig.url}/share.png`,
+              width: 1200,
+              height: 630,
+              alt: 'Paragon Software Solutions, Drupal and AI for public websites',
+            },
+          ],
         }}
+        twitter={{ cardType: 'summary_large_image' }}
       />
     </>
   );

@@ -1,3 +1,4 @@
+import { Questions } from '../components/Questions';
 import {
   Block,
   Bullets,
@@ -6,6 +7,8 @@ import {
   Shell,
   Steps,
 } from '../components/Shell';
+import { pdfQuestions } from '../content/questions';
+import { questions, service } from '../utils/schema';
 
 const steps = [
   [
@@ -35,8 +38,18 @@ const fixes = [
 
 const PdfForms = () => (
   <Shell
-    title="Accessible PDF forms | Paragon Software Solutions"
-    description="Fixed price accessibility fixes for the fillable PDF forms of courts and public agencies."
+    title="Accessible fillable PDF forms, $10 a page | Paragon"
+    description="We fix fillable PDF forms so that a screen reader can name every field. One flat price for courts and public agencies, with a free scan and a free sample."
+    schema={[
+      service({
+        name: 'Accessible fillable PDF forms',
+        description:
+          'Repair of fillable PDF forms so that a screen reader can name every field.',
+        path: '/pdf-forms/',
+        price: { amount: 10, unit: 'page' },
+      }),
+      questions(pdfQuestions),
+    ]}
   >
     <Block className="pt-20 pb-12">
       <h1 className="max-w-3xl text-4xl md:text-5xl font-semibold tracking-tight text-slate-900 leading-tight">
@@ -80,6 +93,10 @@ const PdfForms = () => (
           </p>
         </div>
       </div>
+    </Block>
+
+    <Block className="bg-slate-50 border-t border-slate-200" label="Questions">
+      <Questions items={pdfQuestions} />
     </Block>
 
     <ContactBand heading="Send us your forms page link for a free scan." />

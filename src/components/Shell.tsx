@@ -24,14 +24,27 @@ type ShellProps = {
   title: string;
   description: string;
   children: ReactNode;
+  schema?: object[];
+  noindex?: boolean;
 };
 
-export const Shell = ({ title, description, children }: ShellProps) => {
+export const Shell = ({
+  title,
+  description,
+  children,
+  schema,
+  noindex,
+}: ShellProps) => {
   const { pathname } = useRouter();
 
   return (
     <div className="min-h-screen flex flex-col bg-white text-slate-800 antialiased">
-      <Meta title={title} description={description} />
+      <Meta
+        title={title}
+        description={description}
+        schema={schema}
+        noindex={noindex}
+      />
       <a
         href="#main"
         className="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 bg-white px-3 py-2 border border-slate-900"
@@ -79,15 +92,28 @@ export const Shell = ({ title, description, children }: ShellProps) => {
               Paragon Software Solutions, LLC
             </p>
             <p>Sarasota, Florida</p>
+            <p>
+              <Link href="/accessibility">
+                <a className="inline-block py-1 hover:underline">
+                  Accessibility
+                </a>
+              </Link>
+            </p>
           </div>
           <div>
             <p>
-              <a href={PHONE_HREF} className="hover:underline">
+              <a
+                href={PHONE_HREF}
+                className="inline-block py-1 hover:underline"
+              >
                 {PHONE}
               </a>
             </p>
             <p>
-              <a href={`mailto:${EMAIL}`} className="hover:underline break-all">
+              <a
+                href={`mailto:${EMAIL}`}
+                className="inline-block py-1 hover:underline break-all"
+              >
                 {EMAIL}
               </a>
             </p>
@@ -148,7 +174,7 @@ export const ContactBand = ({ heading }: { heading: string }) => (
       </h2>
       <div className="flex flex-wrap gap-3">
         <Link href="/contact">
-          <a className="inline-block rounded bg-white px-5 py-3 font-medium text-slate-900 hover:bg-slate-200">
+          <a className="inline-block rounded border border-transparent bg-white px-5 py-3 font-medium text-slate-900 hover:bg-slate-200">
             Contact Ethan
           </a>
         </Link>

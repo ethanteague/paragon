@@ -11,7 +11,7 @@ import { serviceGroups, tools } from '../content/services';
 
 const Services = () => (
   <Shell
-    title="Services | Paragon Software Solutions"
+    title="Drupal and AI services | Paragon Software Solutions"
     description="AI assistants and agents, new Drupal 11 sites, upgrades, yearly support, migrations, integrations, accessibility and hosting."
   >
     <Block className="pt-20 pb-4">

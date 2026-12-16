@@ -16,7 +16,7 @@ const send = [
 
 const Contact = () => (
   <Shell
-    title="Contact | Paragon Software Solutions"
+    title="Contact Paragon Software Solutions"
     description="Email or call Paragon Software Solutions about a Drupal website or fillable PDF forms."
   >
     <Block className="pt-20 pb-16">

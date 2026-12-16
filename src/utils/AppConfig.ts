@@ -1,7 +1,5 @@
 export const AppConfig = {
-  site_name: 'Paragon',
-  title: 'Paragon Software Solutions',
-  description:
-    'Drupal upgrades and support for colleges, nonprofits and government',
+  url: 'https://www.paragonsoftwareservice.com',
+  site_name: 'Paragon Software Solutions',
   locale: 'en',
 };

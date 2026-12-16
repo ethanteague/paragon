@@ -1,3 +1,4 @@
+import { Questions } from '../components/Questions';
 import {
   Block,
   Bullets,
@@ -6,6 +7,8 @@ import {
   Shell,
   Steps,
 } from '../components/Shell';
+import { drupalQuestions } from '../content/questions';
+import { questions, service } from '../utils/schema';
 
 const steps = [
   ['Send your web address', 'An email with a link is enough.'],
@@ -36,7 +39,17 @@ const dates = [
 
 const DrupalTen = () => (
   <Shell
-    title="Drupal 10 support ended | Paragon Software Solutions"
+    title="Drupal 10 to Drupal 11 upgrade, $9,600 a year | Paragon"
+    schema={[
+      service({
+        name: 'Drupal 10 to Drupal 11 upgrade with yearly support',
+        description:
+          'A move to Drupal 11, security updates and fixes for one flat yearly price.',
+        path: '/drupal-10/',
+        price: { amount: 9600, unit: 'year' },
+      }),
+      questions(drupalQuestions),
+    ]}
     description="Drupal 10 stopped getting security fixes on December 9, 2026. We move your site to Drupal 11 and support it for a flat yearly price."
   >
     <Block className="pt-20 pb-12">
@@ -83,7 +96,7 @@ const DrupalTen = () => (
     </Block>
 
     <Block
-      className="bg-slate-50 border-t border-slate-200"
+      className="bg-slate-50 border-y border-slate-200"
       label="End of support dates"
     >
       <Heading>When security fixes ended</Heading>
@@ -99,6 +112,10 @@ const DrupalTen = () => (
         We move Drupal 8 and 9 sites on the same plan. A Drupal 7 site needs a
         rebuild, so it has its own price.
       </p>
+    </Block>
+
+    <Block label="Questions">
+      <Questions items={drupalQuestions} />
     </Block>
 
     <ContactBand heading="Not sure which version you run? Send us your web address." />

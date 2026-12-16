@@ -5,12 +5,12 @@ import { caseStudies } from '../../content/work';
 
 const Work = () => (
   <Shell
-    title="Work | Paragon Software Solutions"
+    title="Drupal and AI case studies | Paragon Software Solutions"
     description="Case studies of Drupal builds, upgrades, migrations and support for government, courts, public health and universities."
   >
     <Block className="pt-20 pb-12">
       <h1 className="max-w-3xl text-4xl md:text-5xl font-semibold tracking-tight text-slate-900 leading-tight">
-        Work
+        Drupal and AI case studies
       </h1>
       <p className="mt-6 max-w-2xl text-lg text-slate-600 leading-relaxed">
         Most of our contracts keep client names private, so most of these have

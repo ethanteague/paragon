@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { Block, ContactBand, Heading, Shell } from '../components/Shell';
 import { MTC_URL } from '../content/approvals';
 import { caseStudies } from '../content/work';
+import { website } from '../utils/schema';
 
 const services = [
   [
@@ -38,7 +39,8 @@ const services = [
 
 const Index = () => (
   <Shell
-    title="Paragon Software Solutions | Drupal and AI for public websites"
+    title="Drupal upgrades, support and AI | Paragon Software Solutions"
+    schema={[website]}
     description="We move Drupal sites to Drupal 11, support them for a flat yearly price, and add AI that answers from your own content."
   >
     <Block className="pt-20 pb-20">
@@ -52,7 +54,7 @@ const Index = () => (
       </p>
       <div className="mt-8 flex flex-wrap gap-3">
         <Link href="/drupal-10">
-          <a className="rounded bg-slate-900 px-5 py-3 font-medium text-white hover:bg-slate-700">
+          <a className="rounded border border-transparent bg-slate-900 px-5 py-3 font-medium text-white hover:bg-slate-700">
             Drupal 10 to 11
           </a>
         </Link>

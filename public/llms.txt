@@ -1,0 +1,24 @@
+# Paragon Software Solutions
+
+> A small Drupal and AI firm in Sarasota, Florida. It moves Drupal sites to Drupal 11, supports them for a flat yearly price, repairs fillable PDF forms and adds AI that answers from your own content. Clients are public agencies, courts, colleges and nonprofits in the United States.
+
+Key facts:
+
+- Drupal 10 stopped getting security fixes on December 9, 2026. A move to Drupal 11 with a year of support is $9,600 for most sites.
+- Fillable PDF forms: $10 a page for forms that need a fix, with a free scan and one free sample.
+- Ethan Teague leads the firm. He has worked with Drupal for 18 years and was a senior architect on the VA.gov content system from 2018 to 2022.
+- Small business, active in SAM.gov. UEI QB7ANQTT7Y57, CAGE 9BN04. NAICS 541511, 541512, 541513 and 541519.
+- On the approved website support list of the Metropolitan Transportation Commission, San Francisco Bay Area, May 2026 to June 2029.
+- Contact: ethan.teague@paragonsoftwareservice.com, (941) 915-1811.
+
+## Pages
+
+- [Drupal 10 to 11](https://www.paragonsoftwareservice.com/drupal-10/): price, what's included, steps and end of support dates
+- [AI](https://www.paragonsoftwareservice.com/ai/): help assistants, search, document reading, agents and private models
+- [Services](https://www.paragonsoftwareservice.com/services/): all services and the tools we use
+- [Work](https://www.paragonsoftwareservice.com/work/): eight case studies
+- [VA.gov case study](https://www.paragonsoftwareservice.com/work/va-gov/): the content system behind a national site
+- [PDF forms](https://www.paragonsoftwareservice.com/pdf-forms/): how we make fillable forms work with screen readers
+- [About](https://www.paragonsoftwareservice.com/about/): experience, open source modules and company details
+- [Contact](https://www.paragonsoftwareservice.com/contact/): email and phone
+- [Accessibility](https://www.paragonsoftwareservice.com/accessibility/): how we test this site
