@@ -44,6 +44,25 @@ export const drupalSevenQuestions: [string, string][] = [
   ],
 ];
 
+export const webCompanyQuestions: [string, string][] = [
+  [
+    'Which versions do you take?',
+    'Drupal 7, 8, 9 and 10. A move from Drupal 7 is a rebuild, so it costs more than the others.',
+  ],
+  [
+    'Do our clients find out about you?',
+    "Not from us. We don't write to them, and we work under your name.",
+  ],
+  [
+    'Can you work on our servers?',
+    "Yes. Drupal 11 needs PHP 8.3 or newer, so we check that first. If your server can't run it, you know before you get a price.",
+  ],
+  [
+    'Who does the work?',
+    'Ethan Teague leads it. He has worked with Drupal for 18 years, four of them on VA.gov.',
+  ],
+];
+
 export const aiQuestions: [string, string][] = [
   [
     'Can an AI assistant answer only from our own website?',

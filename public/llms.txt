@@ -16,6 +16,7 @@ Key facts:
 
 - [Drupal 10 to 11](https://www.paragonsoftwareservice.com/drupal-10/): price, what's included, steps and end of support dates
 - [Drupal 7](https://www.paragonsoftwareservice.com/drupal-7/): what ends on January 5, 2027, what a move takes and how the price works
+- [For web companies](https://www.paragonsoftwareservice.com/web-companies/): moves of their old Drupal client sites to Drupal 11, under their name
 - [AI](https://www.paragonsoftwareservice.com/ai/): help assistants, search, document reading, agents and private models
 - [Services](https://www.paragonsoftwareservice.com/services/): all services and the tools we use
 - [Work](https://www.paragonsoftwareservice.com/work/): eight case studies

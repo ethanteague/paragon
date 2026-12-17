@@ -22,6 +22,14 @@ const Services = () => (
         We take full projects and small jobs. A first job can be one upgrade,
         one AI test on your own content or one broken import.
       </p>
+      <p className="mt-4 max-w-2xl text-slate-700">
+        Do you run a web company with old Drupal client sites?{' '}
+        <Link href="/web-companies">
+          <a className="font-medium text-primary-700 underline underline-offset-4">
+            See how we move them under your name
+          </a>
+        </Link>
+      </p>
     </Block>
 
     <Block className="pt-10">
