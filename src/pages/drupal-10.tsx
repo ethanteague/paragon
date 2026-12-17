@@ -31,7 +31,7 @@ const included = [
 ];
 
 const dates = [
-  ['Drupal 10', 'December 9, 2026'],
+  ['Drupal 10', 'December 11, 2026'],
   ['Drupal 9', 'November 2023'],
   ['Drupal 8', 'November 2021'],
   ['Drupal 7', 'January 2025'],
@@ -50,15 +50,27 @@ const DrupalTen = () => (
       }),
       questions(drupalQuestions),
     ]}
-    description="Drupal 10 stopped getting security fixes on December 9, 2026. We move your site to Drupal 11 and support it for a flat yearly price."
+    description="Support for Drupal 10 ended on December 11, 2026. We move your site to Drupal 11 and support it for a flat yearly price."
   >
     <Block className="pt-20 pb-12">
       <h1 className="max-w-3xl text-4xl md:text-5xl font-semibold tracking-tight text-slate-900 leading-tight">
-        Drupal 10 stopped getting security fixes on December 9
+        Support for Drupal 10 ended on December 11
       </h1>
       <p className="mt-6 max-w-2xl text-lg text-slate-600 leading-relaxed">
         Your site still works, but new security holes in Drupal 10 stay open. We
         move your site to Drupal 11, keep it updated and fix what breaks.
+      </p>
+      <p className="mt-6 max-w-2xl text-slate-700">
+        On December 16, 2026, Drupal made one exception. Version 10.6.24 closes
+        a critical hole in the JSON:API module, and attackers already use that
+        hole. If your site has the module, install the update now, or turn the
+        module off until you can.{' '}
+        <a
+          className="font-medium text-primary-700 underline underline-offset-4"
+          href="https://www.drupal.org/sa-core-2026-020"
+        >
+          Read the Drupal security notice
+        </a>
       </p>
     </Block>
 
@@ -99,7 +111,7 @@ const DrupalTen = () => (
       className="bg-slate-50 border-y border-slate-200"
       label="End of support dates"
     >
-      <Heading>When security fixes ended</Heading>
+      <Heading>When support ended</Heading>
       <dl className="mt-4 grid gap-6 sm:grid-cols-2 md:grid-cols-4">
         {dates.map(([version, date]) => (
           <div key={version}>

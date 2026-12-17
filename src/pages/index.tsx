@@ -48,9 +48,9 @@ const Index = () => (
         We keep Drupal websites safe, current and working.
       </h1>
       <p className="mt-6 max-w-2xl text-lg text-slate-600 leading-relaxed">
-        Drupal 10 stopped getting security fixes on December 9, 2026. We move
-        your site to Drupal 11, then keep it updated and fix what breaks, for a
-        flat yearly price.
+        Support for Drupal 10 ended on December 11, 2026. We move your site to
+        Drupal 11, then keep it updated and fix what breaks, for a flat yearly
+        price.
       </p>
       <div className="mt-8 flex flex-wrap gap-3">
         <Link href="/drupal-10">

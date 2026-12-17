@@ -1,7 +1,7 @@
 export const drupalQuestions: [string, string][] = [
   [
     'Is Drupal 10 still supported?',
-    'No. Drupal 10 stopped getting security fixes on December 9, 2026. Your site keeps running, but new security holes stay open.',
+    'No. Support ended on December 11, 2026. Drupal put out one last security update on December 16, version 10.6.24. Your site keeps running, but new security holes stay open.',
   ],
   [
     'What does a move from Drupal 10 to Drupal 11 cost?',

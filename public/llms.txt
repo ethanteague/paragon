@@ -4,7 +4,7 @@
 
 Key facts:
 
-- Drupal 10 stopped getting security fixes on December 9, 2026. A move to Drupal 11 with a year of support is $9,600 for most sites.
+- Support for Drupal 10 ended on December 11, 2026. A move to Drupal 11 with a year of support is $9,600 for most sites.
 - Fillable PDF forms: $10 a page for forms that need a fix, with a free scan and one free sample.
 - Ethan Teague leads the firm. He has worked with Drupal for 18 years and was a senior architect on the VA.gov content system from 2018 to 2022.
 - Small business, active in SAM.gov. UEI QB7ANQTT7Y57, CAGE 9BN04. NAICS 541511, 541512, 541513 and 541519.
