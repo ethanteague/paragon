@@ -45,12 +45,12 @@ export const caseStudies: CaseStudy[] = [
     slug: 'court-forms',
     name: 'Court PDF forms',
     kind: 'Our own study, with AI',
-    title: '7,489 court PDFs checked, and ten forms repaired as a test',
+    title: '9,018 court PDFs checked, and ten forms repaired as a test',
     problem:
       'Courts post thousands of forms that people must fill in. A screen reader can only say what to type if each field has a name.',
     work: [
-      'Checked 7,489 public PDFs of 14 courts with our own scripts',
-      'Found 4,252 forms with at least one unnamed field, out of 5,157 fillable forms',
+      'Checked 9,018 public PDFs of 15 courts with our own scripts',
+      'Found 4,580 forms with at least one unnamed field, out of 6,657 fillable forms',
       'Repaired ten forms as a test, and AI drafted the field names',
     ],
     result:

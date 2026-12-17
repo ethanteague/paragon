@@ -66,7 +66,7 @@ const Ai = () => (
           <Heading>What we&apos;ve done with it</Heading>
           <div className="mt-4 space-y-4 text-slate-700 leading-relaxed">
             <p>
-              We checked 7,489 court PDFs for fields that a screen reader
+              We checked 9,018 court PDFs for fields that a screen reader
               can&apos;t name. Then AI drafted the names for ten forms as a
               test, and all ten pass the standard check.{' '}
               <Link href="/work#court-forms">
