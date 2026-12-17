@@ -21,6 +21,29 @@ export const drupalQuestions: [string, string][] = [
   ],
 ];
 
+export const drupalSevenQuestions: [string, string][] = [
+  [
+    'Will our site stop working on January 5?',
+    'No. It keeps running. Only the promise of free security updates ends, unless Pantheon extends it.',
+  ],
+  [
+    'Can you finish the move before January 5?',
+    'Not for most sites, because a move needs time for tests. You get the dates with the price, and we tell you what to do until then.',
+  ],
+  [
+    "Our Drupal 7 site isn't at Pantheon. What about us?",
+    'Support from Drupal itself ended on January 5, 2025. Ask your host if someone still sends you security updates. The move is the same.',
+  ],
+  [
+    'Why not go straight to Drupal 12?',
+    "Drupal 12 can't import a Drupal 7 site. Drupal 11 can. The later step from Drupal 11 to Drupal 12 is a normal upgrade.",
+  ],
+  [
+    'Do we have to leave Pantheon?',
+    'No. Pantheon runs Drupal 11 too, so you can stay where you are.',
+  ],
+];
+
 export const aiQuestions: [string, string][] = [
   [
     'Can an AI assistant answer only from our own website?',

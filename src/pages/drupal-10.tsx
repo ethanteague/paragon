@@ -1,3 +1,5 @@
+import Link from 'next/link';
+
 import { Questions } from '../components/Questions';
 import {
   Block,
@@ -122,7 +124,12 @@ const DrupalTen = () => (
       </dl>
       <p className="mt-6 max-w-2xl text-slate-600">
         We move Drupal 8 and 9 sites on the same plan. A Drupal 7 site needs a
-        rebuild, so it has its own price.
+        rebuild, so it has its own price.{' '}
+        <Link href="/drupal-7">
+          <a className="font-medium text-primary-700 underline underline-offset-4">
+            Read about Drupal 7
+          </a>
+        </Link>
       </p>
     </Block>
 

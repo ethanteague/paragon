@@ -5,6 +5,7 @@
 Key facts:
 
 - Support for Drupal 10 ended on December 11, 2026. A move to Drupal 11 with a year of support is $9,600 for most sites.
+- Pantheon promises free security updates for Drupal 7 through January 5, 2027. A move from Drupal 7 to Drupal 11 has one flat price, given in writing after a free look.
 - Fillable PDF forms: $10 a page for forms that need a fix, with a free scan and one free sample.
 - Ethan Teague leads the firm. He has worked with Drupal for 18 years and was a senior architect on the VA.gov content system from 2018 to 2022.
 - Small business, active in SAM.gov. UEI QB7ANQTT7Y57, CAGE 9BN04. NAICS 541511, 541512, 541513 and 541519.
@@ -14,6 +15,7 @@ Key facts:
 ## Pages
 
 - [Drupal 10 to 11](https://www.paragonsoftwareservice.com/drupal-10/): price, what's included, steps and end of support dates
+- [Drupal 7](https://www.paragonsoftwareservice.com/drupal-7/): what ends on January 5, 2027, what a move takes and how the price works
 - [AI](https://www.paragonsoftwareservice.com/ai/): help assistants, search, document reading, agents and private models
 - [Services](https://www.paragonsoftwareservice.com/services/): all services and the tools we use
 - [Work](https://www.paragonsoftwareservice.com/work/): eight case studies
