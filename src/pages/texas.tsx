@@ -139,9 +139,9 @@ const Texas = () => (
       <Heading>Work like this</Heading>
       <p className="mt-4 max-w-2xl text-slate-700">
         Ethan fixes accessibility problems in the templates and content of a
-        state court system&apos;s Drupal site, as a subcontractor to another
-        firm. He did the same for a group of university research lab sites, in
-        many rounds of review.
+        state court system&apos;s Drupal site. He did the same for a group of
+        university research lab sites, in many rounds of review. Most of this
+        work was as a subcontractor to other firms.
       </p>
       <p className="mt-3 text-slate-700">
         <Link href="/work">
