@@ -96,3 +96,53 @@ export const pdfQuestions: [string, string][] = [
     'No. We work on the PDF file itself.',
   ],
 ];
+
+export const adaQuestions: [string, string][] = [
+  [
+    'Does the ADA web rule cover us?',
+    'It covers state and local governments. That includes counties, cities, towns, school districts, public colleges, courts and special districts. We are developers, not lawyers, so ask your counsel what applies to you.',
+  ],
+  [
+    'Which standard does the rule use?',
+    'WCAG 2.1 level AA, for websites and mobile apps.',
+  ],
+  [
+    'Which date applies to us?',
+    'April 26, 2027 for governments that serve 50,000 people or more. April 26, 2028 for smaller governments and for special districts. In April 2026 the Justice Department moved both dates back by one year.',
+  ],
+  [
+    'Does a free check show that we meet the rule?',
+    'No. An automated check of one page finds only part of the problems. It shows where to start.',
+  ],
+  [
+    'Do PDF files count?',
+    'Yes, with some exceptions, for example archived files. Forms that people use today to apply for a service are covered.',
+  ],
+  [
+    'Do you add an accessibility widget to the site?',
+    "No. The fixes go into your site's own code and content.",
+  ],
+];
+
+export const texasQuestions: [string, string][] = [
+  [
+    'Which Texas rules cover websites?',
+    'Title 1 of the Texas Administrative Code has chapter 206 for state websites and chapter 213 for electronic and information resources. They apply to state agencies and public universities.',
+  ],
+  [
+    'Does the federal ADA web rule apply too?',
+    'Yes. It covers state and local governments. Its first date is April 26, 2027, for governments that serve 50,000 people or more.',
+  ],
+  [
+    'Which standard do you test against?',
+    "WCAG 2.1 level AA, the level in the federal rule. If your agency uses its own checklist, we match each line of it to what we tested. Your accessibility coordinator decides what your agency's rules require.",
+  ],
+  [
+    'Our site is in English and Spanish. Do you check both?',
+    'Yes. A page has to say which language each part is in, so a screen reader uses the right voice.',
+  ],
+  [
+    'Do you work on sites that are not Drupal?',
+    'This package is for Drupal sites. Fillable PDF forms are $10 a page on any kind of site.',
+  ],
+];
