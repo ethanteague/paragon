@@ -6,6 +6,8 @@ Key facts:
 
 - Support for Drupal 10 ended on December 11, 2026. A move to Drupal 11 with a year of support is $9,600 for most sites.
 - Pantheon promises free security updates for Drupal 7 through January 5, 2027. A move from Drupal 7 to Drupal 11 has one flat price, given in writing after a free look.
+- Free site check: an automated check of one page with Google Lighthouse. It shows the accessibility score, the failed checks and the Drupal version the site looks like.
+- The federal ADA web rule sets WCAG 2.1 AA for state and local government websites from April 26, 2027 (50,000 people or more) and April 26, 2028 (smaller). Accessibility fixes for Drupal sites have one fixed price, given in writing after a free look.
 - Fillable PDF forms: $10 a page for forms that need a fix, with a free scan and one free sample.
 - Ethan Teague leads the firm. He has worked with Drupal for 18 years and was a senior architect on the VA.gov content system from 2018 to 2022.
 - Small business, active in SAM.gov. UEI QB7ANQTT7Y57, CAGE 9BN04. NAICS 541511, 541512, 541513 and 541519.
@@ -15,6 +17,9 @@ Key facts:
 ## Pages
 
 - [Drupal 10 to 11](https://www.paragonsoftwareservice.com/drupal-10/): price, what's included, steps and end of support dates
+- [Free site check](https://www.paragonsoftwareservice.com/check/): accessibility score, failed checks and Drupal version for one page
+- [ADA web rule](https://www.paragonsoftwareservice.com/ada-title-ii/): the dates, what we check on a Drupal site and what we fix
+- [Texas public sites](https://www.paragonsoftwareservice.com/texas/): a fixed-price accessibility package for Texas public Drupal sites
 - [Drupal 7](https://www.paragonsoftwareservice.com/drupal-7/): what ends on January 5, 2027, what a move takes and how the price works
 - [For web companies](https://www.paragonsoftwareservice.com/web-companies/): moves of their old Drupal client sites to Drupal 11, under their name
 - [AI](https://www.paragonsoftwareservice.com/ai/): help assistants, search, document reading, agents and private models

@@ -4,8 +4,10 @@ import { Questions } from '../components/Questions';
 import {
   Block,
   Bullets,
+  CheckButton,
   ContactBand,
   Heading,
+  linkClass,
   Shell,
   Steps,
 } from '../components/Shell';
@@ -74,6 +76,12 @@ const DrupalTen = () => (
           Read the Drupal security notice
         </a>
       </p>
+      <div className="mt-8 flex flex-wrap items-center gap-x-5 gap-y-3">
+        <CheckButton />
+        <p className="text-slate-700">
+          The free check shows which Drupal version your site looks like.
+        </p>
+      </div>
     </Block>
 
     <Block
@@ -129,6 +137,13 @@ const DrupalTen = () => (
           <a className="font-medium text-primary-700 underline underline-offset-4">
             Read about Drupal 7
           </a>
+        </Link>
+      </p>
+      <p className="mt-3 max-w-2xl text-slate-600">
+        Public bodies also have a date for accessibility: April 26, 2027 for
+        governments that serve 50,000 people or more.{' '}
+        <Link href="/ada-title-ii">
+          <a className={linkClass}>Read about the ADA web rule</a>
         </Link>
       </p>
     </Block>

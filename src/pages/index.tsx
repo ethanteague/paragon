@@ -58,6 +58,11 @@ const Index = () => (
             Drupal 10 to 11
           </a>
         </Link>
+        <Link href="/check">
+          <a className="rounded border border-slate-300 px-5 py-3 font-medium text-slate-900 hover:border-slate-900">
+            Check your site free
+          </a>
+        </Link>
         <Link href="/ai">
           <a className="rounded border border-slate-300 px-5 py-3 font-medium text-slate-900 hover:border-slate-900">
             AI for your site
