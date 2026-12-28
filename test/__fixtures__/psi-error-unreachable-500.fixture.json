@@ -1,0 +1,14 @@
+{
+  "_fixture": "TEST FIXTURE. Written by hand in the shape of a PageSpeed Insights v5 answer. The site is made up. This is not a recording of a real site and it is not shipped in any page.",
+  "error": {
+    "code": 500,
+    "message": "Lighthouse returned error: FAILED_DOCUMENT_REQUEST. Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Details: net::ERR_CONNECTION_FAILED)",
+    "errors": [
+      {
+        "message": "Lighthouse returned error: FAILED_DOCUMENT_REQUEST.",
+        "domain": "lighthouse",
+        "reason": "lighthouseError"
+      }
+    ]
+  }
+}

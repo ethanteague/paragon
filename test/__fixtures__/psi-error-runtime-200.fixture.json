@@ -1,0 +1,24 @@
+{
+  "_fixture": "TEST FIXTURE. Written by hand in the shape of a PageSpeed Insights v5 answer. The site is made up. This is not a recording of a real site and it is not shipped in any page.",
+  "kind": "pagespeedonline#result",
+  "id": "https://down.example.org/",
+  "lighthouseResult": {
+    "requestedUrl": "https://down.example.org/",
+    "finalUrl": "https://down.example.org/",
+    "lighthouseVersion": "12.8.2",
+    "fetchTime": "2026-12-28T15:17:00.000Z",
+    "runtimeError": {
+      "code": "NO_FCP",
+      "message": "The page did not paint any content."
+    },
+    "audits": {},
+    "categories": {
+      "accessibility": {
+        "id": "accessibility",
+        "title": "Accessibility",
+        "score": null,
+        "auditRefs": []
+      }
+    }
+  }
+}

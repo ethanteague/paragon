@@ -1,0 +1,1721 @@
+{
+  "_fixture": "TEST FIXTURE. Written by hand in the shape of a PageSpeed Insights v5 answer. The site is made up. This is not a recording of a real site and it is not shipped in any page.",
+  "captchaResult": "CAPTCHA_NOT_NEEDED",
+  "kind": "pagespeedonline#result",
+  "id": "https://www.example.org/",
+  "loadingExperience": {
+    "initial_url": "https://www.example.org/"
+  },
+  "lighthouseResult": {
+    "requestedUrl": "https://www.example.org/",
+    "finalUrl": "https://www.example.org/",
+    "mainDocumentUrl": "https://www.example.org/",
+    "finalDisplayedUrl": "https://www.example.org/",
+    "lighthouseVersion": "12.8.2",
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/137.0.0.0 Safari/537.36",
+    "fetchTime": "2026-12-28T15:04:11.512Z",
+    "environment": {
+      "networkUserAgent": "",
+      "hostUserAgent": "",
+      "benchmarkIndex": 1500
+    },
+    "runWarnings": [],
+    "configSettings": {
+      "emulatedFormFactor": "desktop",
+      "formFactor": "desktop",
+      "locale": "en-US",
+      "onlyCategories": ["accessibility", "best-practices", "performance"],
+      "channel": "lr"
+    },
+    "audits": {
+      "color-contrast": {
+        "id": "color-contrast",
+        "title": "Lighthouse title for `color-contrast`",
+        "description": "...",
+        "score": 0,
+        "scoreDisplayMode": "binary",
+        "details": {
+          "type": "table",
+          "headings": [
+            {
+              "key": "node",
+              "valueType": "node",
+              "label": "Failing Elements"
+            }
+          ],
+          "items": [
+            {
+              "node": {
+                "type": "node",
+                "lhId": "1-420-X",
+                "path": "1,HTML,1,BODY,0,DIV",
+                "selector": "div.view-news > div.views-row:nth-child(1) > span.date",
+                "boundingRect": {
+                  "top": 10,
+                  "bottom": 40,
+                  "left": 10,
+                  "right": 200,
+                  "width": 190,
+                  "height": 30
+                },
+                "snippet": "<span class=\"date\">December 1, 2026</span>",
+                "nodeLabel": "December 1, 2026",
+                "explanation": "Fix any of the following: ..."
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "1-420-X",
+                "path": "1,HTML,1,BODY,0,DIV",
+                "selector": "div.view-news > div.views-row:nth-child(2) > span.date",
+                "boundingRect": {
+                  "top": 10,
+                  "bottom": 40,
+                  "left": 10,
+                  "right": 200,
+                  "width": 190,
+                  "height": 30
+                },
+                "snippet": "<span class=\"date\">December 2, 2026</span>",
+                "nodeLabel": "December 2, 2026",
+                "explanation": "Fix any of the following: ..."
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "1-420-X",
+                "path": "1,HTML,1,BODY,0,DIV",
+                "selector": "div.view-news > div.views-row:nth-child(3) > span.date",
+                "boundingRect": {
+                  "top": 10,
+                  "bottom": 40,
+                  "left": 10,
+                  "right": 200,
+                  "width": 190,
+                  "height": 30
+                },
+                "snippet": "<span class=\"date\">December 3, 2026</span>",
+                "nodeLabel": "December 3, 2026",
+                "explanation": "Fix any of the following: ..."
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "1-420-X",
+                "path": "1,HTML,1,BODY,0,DIV",
+                "selector": "div.view-news > div.views-row:nth-child(4) > span.date",
+                "boundingRect": {
+                  "top": 10,
+                  "bottom": 40,
+                  "left": 10,
+                  "right": 200,
+                  "width": 190,
+                  "height": 30
+                },
+                "snippet": "<span class=\"date\">December 4, 2026</span>",
+                "nodeLabel": "December 4, 2026",
+                "explanation": "Fix any of the following: ..."
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "1-420-X",
+                "path": "1,HTML,1,BODY,0,DIV",
+                "selector": "div.view-news > div.views-row:nth-child(5) > span.date",
+                "boundingRect": {
+                  "top": 10,
+                  "bottom": 40,
+                  "left": 10,
+                  "right": 200,
+                  "width": 190,
+                  "height": 30
+                },
+                "snippet": "<span class=\"date\">December 5, 2026</span>",
+                "nodeLabel": "December 5, 2026",
+                "explanation": "Fix any of the following: ..."
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "1-420-X",
+                "path": "1,HTML,1,BODY,0,DIV",
+                "selector": "div.view-news > div.views-row:nth-child(6) > span.date",
+                "boundingRect": {
+                  "top": 10,
+                  "bottom": 40,
+                  "left": 10,
+                  "right": 200,
+                  "width": 190,
+                  "height": 30
+                },
+                "snippet": "<span class=\"date\">December 6, 2026</span>",
+                "nodeLabel": "December 6, 2026",
+                "explanation": "Fix any of the following: ..."
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "1-420-X",
+                "path": "1,HTML,1,BODY,0,DIV",
+                "selector": "div.view-news > div.views-row:nth-child(7) > span.date",
+                "boundingRect": {
+                  "top": 10,
+                  "bottom": 40,
+                  "left": 10,
+                  "right": 200,
+                  "width": 190,
+                  "height": 30
+                },
+                "snippet": "<span class=\"date\">December 7, 2026</span>",
+                "nodeLabel": "December 7, 2026",
+                "explanation": "Fix any of the following: ..."
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "1-420-X",
+                "path": "1,HTML,1,BODY,0,DIV",
+                "selector": "div.view-news > div.views-row:nth-child(8) > span.date",
+                "boundingRect": {
+                  "top": 10,
+                  "bottom": 40,
+                  "left": 10,
+                  "right": 200,
+                  "width": 190,
+                  "height": 30
+                },
+                "snippet": "<span class=\"date\">December 8, 2026</span>",
+                "nodeLabel": "December 8, 2026",
+                "explanation": "Fix any of the following: ..."
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "1-420-X",
+                "path": "1,HTML,1,BODY,0,DIV",
+                "selector": "div.view-news > div.views-row:nth-child(9) > span.date",
+                "boundingRect": {
+                  "top": 10,
+                  "bottom": 40,
+                  "left": 10,
+                  "right": 200,
+                  "width": 190,
+                  "height": 30
+                },
+                "snippet": "<span class=\"date\">December 9, 2026</span>",
+                "nodeLabel": "December 9, 2026",
+                "explanation": "Fix any of the following: ..."
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "1-428-X",
+                "path": "1,HTML,1,BODY,0,DIV",
+                "selector": "div.view-news > div.views-row:nth-child(10) > span.date",
+                "boundingRect": {
+                  "top": 10,
+                  "bottom": 40,
+                  "left": 10,
+                  "right": 200,
+                  "width": 190,
+                  "height": 30
+                },
+                "snippet": "<span class=\"date\">December 10, 2026</span>",
+                "nodeLabel": "December 10, 2026",
+                "explanation": "Fix any of the following: ..."
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "1-428-X",
+                "path": "1,HTML,1,BODY,0,DIV",
+                "selector": "div.view-news > div.views-row:nth-child(11) > span.date",
+                "boundingRect": {
+                  "top": 10,
+                  "bottom": 40,
+                  "left": 10,
+                  "right": 200,
+                  "width": 190,
+                  "height": 30
+                },
+                "snippet": "<span class=\"date\">December 11, 2026</span>",
+                "nodeLabel": "December 11, 2026",
+                "explanation": "Fix any of the following: ..."
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "1-428-X",
+                "path": "1,HTML,1,BODY,0,DIV",
+                "selector": "div.view-news > div.views-row:nth-child(12) > span.date",
+                "boundingRect": {
+                  "top": 10,
+                  "bottom": 40,
+                  "left": 10,
+                  "right": 200,
+                  "width": 190,
+                  "height": 30
+                },
+                "snippet": "<span class=\"date\">December 12, 2026</span>",
+                "nodeLabel": "December 12, 2026",
+                "explanation": "Fix any of the following: ..."
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "1-428-X",
+                "path": "1,HTML,1,BODY,0,DIV",
+                "selector": "div.view-news > div.views-row:nth-child(13) > span.date",
+                "boundingRect": {
+                  "top": 10,
+                  "bottom": 40,
+                  "left": 10,
+                  "right": 200,
+                  "width": 190,
+                  "height": 30
+                },
+                "snippet": "<span class=\"date\">December 13, 2026</span>",
+                "nodeLabel": "December 13, 2026",
+                "explanation": "Fix any of the following: ..."
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "1-428-X",
+                "path": "1,HTML,1,BODY,0,DIV",
+                "selector": "div.view-news > div.views-row:nth-child(14) > span.date",
+                "boundingRect": {
+                  "top": 10,
+                  "bottom": 40,
+                  "left": 10,
+                  "right": 200,
+                  "width": 190,
+                  "height": 30
+                },
+                "snippet": "<span class=\"date\">December 14, 2026</span>",
+                "nodeLabel": "December 14, 2026",
+                "explanation": "Fix any of the following: ..."
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "1-428-X",
+                "path": "1,HTML,1,BODY,0,DIV",
+                "selector": "div.view-news > div.views-row:nth-child(15) > span.date",
+                "boundingRect": {
+                  "top": 10,
+                  "bottom": 40,
+                  "left": 10,
+                  "right": 200,
+                  "width": 190,
+                  "height": 30
+                },
+                "snippet": "<span class=\"date\">December 15, 2026</span>",
+                "nodeLabel": "December 15, 2026",
+                "explanation": "Fix any of the following: ..."
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "1-428-X",
+                "path": "1,HTML,1,BODY,0,DIV",
+                "selector": "div.view-news > div.views-row:nth-child(16) > span.date",
+                "boundingRect": {
+                  "top": 10,
+                  "bottom": 40,
+                  "left": 10,
+                  "right": 200,
+                  "width": 190,
+                  "height": 30
+                },
+                "snippet": "<span class=\"date\">December 16, 2026</span>",
+                "nodeLabel": "December 16, 2026",
+                "explanation": "Fix any of the following: ..."
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "1-428-X",
+                "path": "1,HTML,1,BODY,0,DIV",
+                "selector": "div.view-news > div.views-row:nth-child(17) > span.date",
+                "boundingRect": {
+                  "top": 10,
+                  "bottom": 40,
+                  "left": 10,
+                  "right": 200,
+                  "width": 190,
+                  "height": 30
+                },
+                "snippet": "<span class=\"date\">December 17, 2026</span>",
+                "nodeLabel": "December 17, 2026",
+                "explanation": "Fix any of the following: ..."
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "1-428-X",
+                "path": "1,HTML,1,BODY,0,DIV",
+                "selector": "div.view-news > div.views-row:nth-child(18) > span.date",
+                "boundingRect": {
+                  "top": 10,
+                  "bottom": 40,
+                  "left": 10,
+                  "right": 200,
+                  "width": 190,
+                  "height": 30
+                },
+                "snippet": "<span class=\"date\">December 18, 2026</span>",
+                "nodeLabel": "December 18, 2026",
+                "explanation": "Fix any of the following: ..."
+              }
+            }
+          ],
+          "debugData": {
+            "type": "debugdata",
+            "impact": "serious",
+            "tags": ["cat.color", "wcag2aa"]
+          }
+        }
+      },
+      "image-alt": {
+        "id": "image-alt",
+        "title": "Lighthouse title for `image-alt`",
+        "description": "...",
+        "score": 0,
+        "scoreDisplayMode": "binary",
+        "details": {
+          "type": "table",
+          "headings": [
+            {
+              "key": "node",
+              "valueType": "node",
+              "label": "Failing Elements"
+            }
+          ],
+          "items": [
+            {
+              "node": {
+                "type": "node",
+                "lhId": "1-455-X",
+                "path": "1,HTML,1,BODY,0,DIV",
+                "selector": "div.field--name-field-image > img:nth-child(1)",
+                "boundingRect": {
+                  "top": 10,
+                  "bottom": 40,
+                  "left": 10,
+                  "right": 200,
+                  "width": 190,
+                  "height": 30
+                },
+                "snippet": "<img src=\"/sites/default/files/styles/large/public/2026-11/photo-1.jpg\" width=\"480\" height=\"320\" data-drupal-selector=\"edit-image-1\">",
+                "nodeLabel": "img",
+                "explanation": "Fix any of the following: ..."
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "1-455-X",
+                "path": "1,HTML,1,BODY,0,DIV",
+                "selector": "div.field--name-field-image > img:nth-child(2)",
+                "boundingRect": {
+                  "top": 10,
+                  "bottom": 40,
+                  "left": 10,
+                  "right": 200,
+                  "width": 190,
+                  "height": 30
+                },
+                "snippet": "<img src=\"/sites/default/files/styles/large/public/2026-11/photo-2.jpg\" width=\"480\" height=\"320\" data-drupal-selector=\"edit-image-2\">",
+                "nodeLabel": "img",
+                "explanation": "Fix any of the following: ..."
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "1-455-X",
+                "path": "1,HTML,1,BODY,0,DIV",
+                "selector": "div.field--name-field-image > img:nth-child(3)",
+                "boundingRect": {
+                  "top": 10,
+                  "bottom": 40,
+                  "left": 10,
+                  "right": 200,
+                  "width": 190,
+                  "height": 30
+                },
+                "snippet": "<img src=\"/sites/default/files/styles/large/public/2026-11/photo-3.jpg\" width=\"480\" height=\"320\" data-drupal-selector=\"edit-image-3\">",
+                "nodeLabel": "img",
+                "explanation": "Fix any of the following: ..."
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "1-455-X",
+                "path": "1,HTML,1,BODY,0,DIV",
+                "selector": "div.field--name-field-image > img:nth-child(4)",
+                "boundingRect": {
+                  "top": 10,
+                  "bottom": 40,
+                  "left": 10,
+                  "right": 200,
+                  "width": 190,
+                  "height": 30
+                },
+                "snippet": "<img src=\"/sites/default/files/styles/large/public/2026-11/photo-4.jpg\" width=\"480\" height=\"320\" data-drupal-selector=\"edit-image-4\">",
+                "nodeLabel": "img",
+                "explanation": "Fix any of the following: ..."
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "1-455-X",
+                "path": "1,HTML,1,BODY,0,DIV",
+                "selector": "div.field--name-field-image > img:nth-child(5)",
+                "boundingRect": {
+                  "top": 10,
+                  "bottom": 40,
+                  "left": 10,
+                  "right": 200,
+                  "width": 190,
+                  "height": 30
+                },
+                "snippet": "<img src=\"/sites/default/files/styles/large/public/2026-11/photo-5.jpg\" width=\"480\" height=\"320\" data-drupal-selector=\"edit-image-5\">",
+                "nodeLabel": "img",
+                "explanation": "Fix any of the following: ..."
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "1-455-X",
+                "path": "1,HTML,1,BODY,0,DIV",
+                "selector": "div.field--name-field-image > img:nth-child(6)",
+                "boundingRect": {
+                  "top": 10,
+                  "bottom": 40,
+                  "left": 10,
+                  "right": 200,
+                  "width": 190,
+                  "height": 30
+                },
+                "snippet": "<img src=\"/sites/default/files/styles/large/public/2026-11/photo-6.jpg\" width=\"480\" height=\"320\" data-drupal-selector=\"edit-image-6\">",
+                "nodeLabel": "img",
+                "explanation": "Fix any of the following: ..."
+              }
+            }
+          ],
+          "debugData": {
+            "type": "debugdata",
+            "impact": "serious",
+            "tags": ["cat.color", "wcag2aa"]
+          }
+        }
+      },
+      "link-name": {
+        "id": "link-name",
+        "title": "Lighthouse title for `link-name`",
+        "description": "...",
+        "score": 0,
+        "scoreDisplayMode": "binary",
+        "details": {
+          "type": "table",
+          "headings": [
+            {
+              "key": "node",
+              "valueType": "node",
+              "label": "Failing Elements"
+            }
+          ],
+          "items": [
+            {
+              "node": {
+                "type": "node",
+                "lhId": "1-282-X",
+                "path": "1,HTML,1,BODY,0,DIV",
+                "selector": "ul.social > li:nth-child(1) > a",
+                "boundingRect": {
+                  "top": 10,
+                  "bottom": 40,
+                  "left": 10,
+                  "right": 200,
+                  "width": 190,
+                  "height": 30
+                },
+                "snippet": "<a href=\"https://social.example.org/0\" class=\"icon icon--social\">",
+                "nodeLabel": "a.icon",
+                "explanation": "Fix any of the following: ..."
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "1-282-X",
+                "path": "1,HTML,1,BODY,0,DIV",
+                "selector": "ul.social > li:nth-child(2) > a",
+                "boundingRect": {
+                  "top": 10,
+                  "bottom": 40,
+                  "left": 10,
+                  "right": 200,
+                  "width": 190,
+                  "height": 30
+                },
+                "snippet": "<a href=\"https://social.example.org/1\" class=\"icon icon--social\">",
+                "nodeLabel": "a.icon",
+                "explanation": "Fix any of the following: ..."
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "1-282-X",
+                "path": "1,HTML,1,BODY,0,DIV",
+                "selector": "ul.social > li:nth-child(3) > a",
+                "boundingRect": {
+                  "top": 10,
+                  "bottom": 40,
+                  "left": 10,
+                  "right": 200,
+                  "width": 190,
+                  "height": 30
+                },
+                "snippet": "<a href=\"https://social.example.org/2\" class=\"icon icon--social\">",
+                "nodeLabel": "a.icon",
+                "explanation": "Fix any of the following: ..."
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "1-282-X",
+                "path": "1,HTML,1,BODY,0,DIV",
+                "selector": "ul.social > li:nth-child(4) > a",
+                "boundingRect": {
+                  "top": 10,
+                  "bottom": 40,
+                  "left": 10,
+                  "right": 200,
+                  "width": 190,
+                  "height": 30
+                },
+                "snippet": "<a href=\"https://social.example.org/3\" class=\"icon icon--social\">",
+                "nodeLabel": "a.icon",
+                "explanation": "Fix any of the following: ..."
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "1-282-X",
+                "path": "1,HTML,1,BODY,0,DIV",
+                "selector": "ul.social > li:nth-child(5) > a",
+                "boundingRect": {
+                  "top": 10,
+                  "bottom": 40,
+                  "left": 10,
+                  "right": 200,
+                  "width": 190,
+                  "height": 30
+                },
+                "snippet": "<a href=\"https://social.example.org/4\" class=\"icon icon--social\">",
+                "nodeLabel": "a.icon",
+                "explanation": "Fix any of the following: ..."
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "1-282-X",
+                "path": "1,HTML,1,BODY,0,DIV",
+                "selector": "ul.social > li:nth-child(6) > a",
+                "boundingRect": {
+                  "top": 10,
+                  "bottom": 40,
+                  "left": 10,
+                  "right": 200,
+                  "width": 190,
+                  "height": 30
+                },
+                "snippet": "<a href=\"https://social.example.org/5\" class=\"icon icon--social\">",
+                "nodeLabel": "a.icon",
+                "explanation": "Fix any of the following: ..."
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "1-282-X",
+                "path": "1,HTML,1,BODY,0,DIV",
+                "selector": "ul.social > li:nth-child(7) > a",
+                "boundingRect": {
+                  "top": 10,
+                  "bottom": 40,
+                  "left": 10,
+                  "right": 200,
+                  "width": 190,
+                  "height": 30
+                },
+                "snippet": "<a href=\"https://social.example.org/6\" class=\"icon icon--social\">",
+                "nodeLabel": "a.icon",
+                "explanation": "Fix any of the following: ..."
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "1-282-X",
+                "path": "1,HTML,1,BODY,0,DIV",
+                "selector": "ul.social > li:nth-child(8) > a",
+                "boundingRect": {
+                  "top": 10,
+                  "bottom": 40,
+                  "left": 10,
+                  "right": 200,
+                  "width": 190,
+                  "height": 30
+                },
+                "snippet": "<a href=\"https://social.example.org/7\" class=\"icon icon--social\">",
+                "nodeLabel": "a.icon",
+                "explanation": "Fix any of the following: ..."
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "1-282-X",
+                "path": "1,HTML,1,BODY,0,DIV",
+                "selector": "ul.social > li:nth-child(9) > a",
+                "boundingRect": {
+                  "top": 10,
+                  "bottom": 40,
+                  "left": 10,
+                  "right": 200,
+                  "width": 190,
+                  "height": 30
+                },
+                "snippet": "<a href=\"https://social.example.org/8\" class=\"icon icon--social\">",
+                "nodeLabel": "a.icon",
+                "explanation": "Fix any of the following: ..."
+              }
+            }
+          ],
+          "debugData": {
+            "type": "debugdata",
+            "impact": "serious",
+            "tags": ["cat.color", "wcag2aa"]
+          }
+        }
+      },
+      "button-name": {
+        "id": "button-name",
+        "title": "button-name",
+        "description": "...",
+        "score": 1,
+        "scoreDisplayMode": "binary",
+        "details": {
+          "type": "table",
+          "headings": [],
+          "items": []
+        }
+      },
+      "label": {
+        "id": "label",
+        "title": "Lighthouse title for `label`",
+        "description": "...",
+        "score": 0,
+        "scoreDisplayMode": "binary",
+        "details": {
+          "type": "table",
+          "headings": [
+            {
+              "key": "node",
+              "valueType": "node",
+              "label": "Failing Elements"
+            }
+          ],
+          "items": [
+            {
+              "node": {
+                "type": "node",
+                "lhId": "1-437-X",
+                "path": "1,HTML,1,BODY,0,DIV",
+                "selector": "form#search-block-form > input:nth-child(1)",
+                "boundingRect": {
+                  "top": 10,
+                  "bottom": 40,
+                  "left": 10,
+                  "right": 200,
+                  "width": 190,
+                  "height": 30
+                },
+                "snippet": "<input data-drupal-selector=\"edit-keys\" type=\"search\" id=\"edit-keys\" name=\"keys\" value=\"\" size=\"15\" maxlength=\"128\" class=\"form-search\">",
+                "nodeLabel": "input#edit-keys",
+                "explanation": "Fix any of the following: ..."
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "1-437-X",
+                "path": "1,HTML,1,BODY,0,DIV",
+                "selector": "form#search-block-form > input:nth-child(2)",
+                "boundingRect": {
+                  "top": 10,
+                  "bottom": 40,
+                  "left": 10,
+                  "right": 200,
+                  "width": 190,
+                  "height": 30
+                },
+                "snippet": "<input data-drupal-selector=\"edit-keys\" type=\"search\" id=\"edit-keys\" name=\"keys\" value=\"\" size=\"15\" maxlength=\"128\" class=\"form-search\">",
+                "nodeLabel": "input#edit-keys",
+                "explanation": "Fix any of the following: ..."
+              }
+            }
+          ],
+          "debugData": {
+            "type": "debugdata",
+            "impact": "serious",
+            "tags": ["cat.color", "wcag2aa"]
+          }
+        }
+      },
+      "select-name": {
+        "id": "select-name",
+        "title": "select-name",
+        "description": "...",
+        "score": null,
+        "scoreDisplayMode": "notApplicable"
+      },
+      "frame-title": {
+        "id": "frame-title",
+        "title": "frame-title",
+        "description": "...",
+        "score": 1,
+        "scoreDisplayMode": "binary",
+        "details": {
+          "type": "table",
+          "headings": [],
+          "items": []
+        }
+      },
+      "document-title": {
+        "id": "document-title",
+        "title": "Lighthouse title for `document-title`",
+        "description": "...",
+        "score": 0,
+        "scoreDisplayMode": "binary",
+        "details": {
+          "type": "table",
+          "headings": [
+            {
+              "key": "node",
+              "valueType": "node",
+              "label": "Failing Elements"
+            }
+          ],
+          "items": [],
+          "debugData": {
+            "type": "debugdata",
+            "impact": "serious",
+            "tags": ["cat.color", "wcag2aa"]
+          }
+        }
+      },
+      "heading-order": {
+        "id": "heading-order",
+        "title": "Lighthouse title for `heading-order`",
+        "description": "...",
+        "score": 0,
+        "scoreDisplayMode": "binary",
+        "details": {
+          "type": "table",
+          "headings": [
+            {
+              "key": "node",
+              "valueType": "node",
+              "label": "Failing Elements"
+            }
+          ],
+          "items": [
+            {
+              "node": {
+                "type": "node",
+                "lhId": "1-294-X",
+                "path": "1,HTML,1,BODY,0,DIV",
+                "selector": "div.region-content > h4:nth-child(1)",
+                "boundingRect": {
+                  "top": 10,
+                  "bottom": 40,
+                  "left": 10,
+                  "right": 200,
+                  "width": 190,
+                  "height": 30
+                },
+                "snippet": "<h4 class=\"block-title\">Quick links 1</h4>",
+                "nodeLabel": "Quick links 1",
+                "explanation": "Fix any of the following: ..."
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "1-294-X",
+                "path": "1,HTML,1,BODY,0,DIV",
+                "selector": "div.region-content > h4:nth-child(2)",
+                "boundingRect": {
+                  "top": 10,
+                  "bottom": 40,
+                  "left": 10,
+                  "right": 200,
+                  "width": 190,
+                  "height": 30
+                },
+                "snippet": "<h4 class=\"block-title\">Quick links 2</h4>",
+                "nodeLabel": "Quick links 2",
+                "explanation": "Fix any of the following: ..."
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "1-294-X",
+                "path": "1,HTML,1,BODY,0,DIV",
+                "selector": "div.region-content > h4:nth-child(3)",
+                "boundingRect": {
+                  "top": 10,
+                  "bottom": 40,
+                  "left": 10,
+                  "right": 200,
+                  "width": 190,
+                  "height": 30
+                },
+                "snippet": "<h4 class=\"block-title\">Quick links 3</h4>",
+                "nodeLabel": "Quick links 3",
+                "explanation": "Fix any of the following: ..."
+              }
+            }
+          ],
+          "debugData": {
+            "type": "debugdata",
+            "impact": "serious",
+            "tags": ["cat.color", "wcag2aa"]
+          }
+        }
+      },
+      "bypass": {
+        "id": "bypass",
+        "title": "bypass",
+        "description": "...",
+        "score": 1,
+        "scoreDisplayMode": "binary",
+        "details": {
+          "type": "table",
+          "headings": [],
+          "items": []
+        }
+      },
+      "tabindex": {
+        "id": "tabindex",
+        "title": "tabindex",
+        "description": "...",
+        "score": 1,
+        "scoreDisplayMode": "binary",
+        "details": {
+          "type": "table",
+          "headings": [],
+          "items": []
+        }
+      },
+      "skip-link": {
+        "id": "skip-link",
+        "title": "skip-link",
+        "description": "...",
+        "score": 1,
+        "scoreDisplayMode": "binary",
+        "details": {
+          "type": "table",
+          "headings": [],
+          "items": []
+        }
+      },
+      "html-has-lang": {
+        "id": "html-has-lang",
+        "title": "html-has-lang",
+        "description": "...",
+        "score": 1,
+        "scoreDisplayMode": "binary",
+        "details": {
+          "type": "table",
+          "headings": [],
+          "items": []
+        }
+      },
+      "html-lang-valid": {
+        "id": "html-lang-valid",
+        "title": "html-lang-valid",
+        "description": "...",
+        "score": 1,
+        "scoreDisplayMode": "binary",
+        "details": {
+          "type": "table",
+          "headings": [],
+          "items": []
+        }
+      },
+      "valid-lang": {
+        "id": "valid-lang",
+        "title": "valid-lang",
+        "description": "...",
+        "score": 1,
+        "scoreDisplayMode": "binary",
+        "details": {
+          "type": "table",
+          "headings": [],
+          "items": []
+        }
+      },
+      "aria-allowed-attr": {
+        "id": "aria-allowed-attr",
+        "title": "aria-allowed-attr",
+        "description": "...",
+        "score": 1,
+        "scoreDisplayMode": "binary",
+        "details": {
+          "type": "table",
+          "headings": [],
+          "items": []
+        }
+      },
+      "aria-hidden-focus": {
+        "id": "aria-hidden-focus",
+        "title": "aria-hidden-focus",
+        "description": "...",
+        "score": 1,
+        "scoreDisplayMode": "binary",
+        "details": {
+          "type": "table",
+          "headings": [],
+          "items": []
+        }
+      },
+      "aria-valid-attr-value": {
+        "id": "aria-valid-attr-value",
+        "title": "Lighthouse title for `aria-valid-attr-value`",
+        "description": "...",
+        "score": 0,
+        "scoreDisplayMode": "binary",
+        "details": {
+          "type": "table",
+          "headings": [
+            {
+              "key": "node",
+              "valueType": "node",
+              "label": "Failing Elements"
+            }
+          ],
+          "items": [
+            {
+              "node": {
+                "type": "node",
+                "lhId": "1-224-X",
+                "path": "1,HTML,1,BODY,0,DIV",
+                "selector": "button.menu-toggle-0",
+                "boundingRect": {
+                  "top": 10,
+                  "bottom": 40,
+                  "left": 10,
+                  "right": 200,
+                  "width": 190,
+                  "height": 30
+                },
+                "snippet": "<button class=\"menu-toggle\" aria-controls=\"main-menu-missing\" aria-expanded=\"false\">",
+                "nodeLabel": "Menu",
+                "explanation": "Fix any of the following: ..."
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "1-224-X",
+                "path": "1,HTML,1,BODY,0,DIV",
+                "selector": "button.menu-toggle-1",
+                "boundingRect": {
+                  "top": 10,
+                  "bottom": 40,
+                  "left": 10,
+                  "right": 200,
+                  "width": 190,
+                  "height": 30
+                },
+                "snippet": "<button class=\"menu-toggle\" aria-controls=\"main-menu-missing\" aria-expanded=\"false\">",
+                "nodeLabel": "Menu",
+                "explanation": "Fix any of the following: ..."
+              }
+            }
+          ],
+          "debugData": {
+            "type": "debugdata",
+            "impact": "serious",
+            "tags": ["cat.color", "wcag2aa"]
+          }
+        }
+      },
+      "aria-required-children": {
+        "id": "aria-required-children",
+        "title": "aria-required-children",
+        "description": "...",
+        "score": 1,
+        "scoreDisplayMode": "binary",
+        "details": {
+          "type": "table",
+          "headings": [],
+          "items": []
+        }
+      },
+      "list": {
+        "id": "list",
+        "title": "list",
+        "description": "...",
+        "score": 1,
+        "scoreDisplayMode": "binary",
+        "details": {
+          "type": "table",
+          "headings": [],
+          "items": []
+        }
+      },
+      "listitem": {
+        "id": "listitem",
+        "title": "listitem",
+        "description": "...",
+        "score": 1,
+        "scoreDisplayMode": "binary",
+        "details": {
+          "type": "table",
+          "headings": [],
+          "items": []
+        }
+      },
+      "td-headers-attr": {
+        "id": "td-headers-attr",
+        "title": "td-headers-attr",
+        "description": "...",
+        "score": null,
+        "scoreDisplayMode": "notApplicable"
+      },
+      "video-caption": {
+        "id": "video-caption",
+        "title": "video-caption",
+        "description": "...",
+        "score": null,
+        "scoreDisplayMode": "notApplicable"
+      },
+      "meta-viewport": {
+        "id": "meta-viewport",
+        "title": "Lighthouse title for `meta-viewport`",
+        "description": "...",
+        "score": 0,
+        "scoreDisplayMode": "binary",
+        "details": {
+          "type": "table",
+          "headings": [
+            {
+              "key": "node",
+              "valueType": "node",
+              "label": "Failing Elements"
+            }
+          ],
+          "items": [
+            {
+              "node": {
+                "type": "node",
+                "lhId": "1-162-X",
+                "path": "1,HTML,1,BODY,0,DIV",
+                "selector": "head > meta",
+                "boundingRect": {
+                  "top": 10,
+                  "bottom": 40,
+                  "left": 10,
+                  "right": 200,
+                  "width": 190,
+                  "height": 30
+                },
+                "snippet": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1\">",
+                "nodeLabel": "head > meta",
+                "explanation": "Fix any of the following: ..."
+              }
+            }
+          ],
+          "debugData": {
+            "type": "debugdata",
+            "impact": "serious",
+            "tags": ["cat.color", "wcag2aa"]
+          }
+        }
+      },
+      "target-size": {
+        "id": "target-size",
+        "title": "target-size",
+        "description": "...",
+        "score": 1,
+        "scoreDisplayMode": "binary",
+        "details": {
+          "type": "table",
+          "headings": [],
+          "items": []
+        }
+      },
+      "table-duplicate-name": {
+        "id": "table-duplicate-name",
+        "title": "Tables have the same content in the summary attribute and `<caption>`.",
+        "description": "...",
+        "score": 0,
+        "scoreDisplayMode": "binary",
+        "details": {
+          "type": "table",
+          "headings": [
+            {
+              "key": "node",
+              "valueType": "node",
+              "label": "Failing Elements"
+            }
+          ],
+          "items": [
+            {
+              "node": {
+                "type": "node",
+                "lhId": "1-141-X",
+                "path": "1,HTML,1,BODY,0,DIV",
+                "selector": "table.meetings",
+                "boundingRect": {
+                  "top": 10,
+                  "bottom": 40,
+                  "left": 10,
+                  "right": 200,
+                  "width": 190,
+                  "height": 30
+                },
+                "snippet": "<table class=\"meetings\" summary=\"Meetings\">",
+                "nodeLabel": "Meetings",
+                "explanation": "Fix any of the following: ..."
+              }
+            }
+          ],
+          "debugData": {
+            "type": "debugdata",
+            "impact": "serious",
+            "tags": ["cat.color", "wcag2aa"]
+          }
+        }
+      },
+      "identical-links-same-purpose": {
+        "id": "identical-links-same-purpose",
+        "title": "identical-links-same-purpose",
+        "description": "...",
+        "score": 1,
+        "scoreDisplayMode": "binary",
+        "details": {
+          "type": "table",
+          "headings": [],
+          "items": []
+        }
+      },
+      "focusable-controls": {
+        "id": "focusable-controls",
+        "title": "Manual check: focusable-controls",
+        "description": "...",
+        "score": null,
+        "scoreDisplayMode": "manual"
+      },
+      "interactive-element-affordance": {
+        "id": "interactive-element-affordance",
+        "title": "Manual check: interactive-element-affordance",
+        "description": "...",
+        "score": null,
+        "scoreDisplayMode": "manual"
+      },
+      "logical-tab-order": {
+        "id": "logical-tab-order",
+        "title": "Manual check: logical-tab-order",
+        "description": "...",
+        "score": null,
+        "scoreDisplayMode": "manual"
+      },
+      "visual-order-follows-dom": {
+        "id": "visual-order-follows-dom",
+        "title": "Manual check: visual-order-follows-dom",
+        "description": "...",
+        "score": null,
+        "scoreDisplayMode": "manual"
+      },
+      "focus-traps": {
+        "id": "focus-traps",
+        "title": "Manual check: focus-traps",
+        "description": "...",
+        "score": null,
+        "scoreDisplayMode": "manual"
+      },
+      "managed-focus": {
+        "id": "managed-focus",
+        "title": "Manual check: managed-focus",
+        "description": "...",
+        "score": null,
+        "scoreDisplayMode": "manual"
+      },
+      "use-landmarks": {
+        "id": "use-landmarks",
+        "title": "Manual check: use-landmarks",
+        "description": "...",
+        "score": null,
+        "scoreDisplayMode": "manual"
+      },
+      "offscreen-content-hidden": {
+        "id": "offscreen-content-hidden",
+        "title": "Manual check: offscreen-content-hidden",
+        "description": "...",
+        "score": null,
+        "scoreDisplayMode": "manual"
+      },
+      "custom-controls-labels": {
+        "id": "custom-controls-labels",
+        "title": "Manual check: custom-controls-labels",
+        "description": "...",
+        "score": null,
+        "scoreDisplayMode": "manual"
+      },
+      "custom-controls-roles": {
+        "id": "custom-controls-roles",
+        "title": "Manual check: custom-controls-roles",
+        "description": "...",
+        "score": null,
+        "scoreDisplayMode": "manual"
+      },
+      "network-requests": {
+        "id": "network-requests",
+        "title": "Network Requests",
+        "description": "Lists the network requests that were made during page load.",
+        "score": 1,
+        "scoreDisplayMode": "informative",
+        "details": {
+          "type": "table",
+          "headings": [
+            {
+              "key": "url",
+              "valueType": "url",
+              "label": "URL"
+            }
+          ],
+          "items": [
+            {
+              "url": "https://www.example.org/",
+              "sessionTargetType": "page",
+              "protocol": "h2",
+              "rendererStartTime": 0,
+              "networkRequestTime": 1,
+              "networkEndTime": 80,
+              "finished": true,
+              "transferSize": 12000,
+              "resourceSize": 40000,
+              "statusCode": 200,
+              "mimeType": "text/html",
+              "resourceType": "Document",
+              "priority": "High"
+            },
+            {
+              "url": "https://www.example.org/sites/default/files/css/css_oK3xV2kq7yZ1dJ9bTtR5nL0uWmEoPq8sHcYf4GgAaB0.css?delta=0&language=en&theme=city&include=eJxLzi9K1U8pKi1IzNFLzyrWSc7PS0lNSU3RAQBqUwkz",
+              "sessionTargetType": "page",
+              "protocol": "h2",
+              "rendererStartTime": 12,
+              "networkRequestTime": 13,
+              "networkEndTime": 92,
+              "finished": true,
+              "transferSize": 12000,
+              "resourceSize": 40000,
+              "statusCode": 200,
+              "mimeType": "text/css",
+              "resourceType": "Stylesheet",
+              "priority": "High"
+            },
+            {
+              "url": "https://www.example.org/sites/default/files/css/css_Zr8pQ1mN5vX2cB7kL9jH3gF6dS4aP0oI8uY1tR5eW2q.css?delta=1&language=en&theme=city&include=eJxLzi9K1U8pKi1IzNFLzyrWSc7PS0lNSU3RAQBqUwkz",
+              "sessionTargetType": "page",
+              "protocol": "h2",
+              "rendererStartTime": 24,
+              "networkRequestTime": 25,
+              "networkEndTime": 104,
+              "finished": true,
+              "transferSize": 12000,
+              "resourceSize": 40000,
+              "statusCode": 200,
+              "mimeType": "text/css",
+              "resourceType": "Stylesheet",
+              "priority": "High"
+            },
+            {
+              "url": "https://www.example.org/sites/default/files/js/js_Qw3Er5Ty7Ui9Op1As3Df5Gh7Jk9Lz1Xc3Vb5Nm7Qw9E.js?scope=footer&delta=0&language=en&theme=city&include=eJxLzi9K1U8pKi1IzNFLzyrWSc7PS0lNSU3RAQBqUwkz",
+              "sessionTargetType": "page",
+              "protocol": "h2",
+              "rendererStartTime": 36,
+              "networkRequestTime": 37,
+              "networkEndTime": 116,
+              "finished": true,
+              "transferSize": 12000,
+              "resourceSize": 40000,
+              "statusCode": 200,
+              "mimeType": "application/javascript",
+              "resourceType": "Script",
+              "priority": "High"
+            },
+            {
+              "url": "https://www.example.org/themes/custom/city/logo.svg",
+              "sessionTargetType": "page",
+              "protocol": "h2",
+              "rendererStartTime": 48,
+              "networkRequestTime": 49,
+              "networkEndTime": 128,
+              "finished": true,
+              "transferSize": 12000,
+              "resourceSize": 40000,
+              "statusCode": 200,
+              "mimeType": "text/html",
+              "resourceType": "Document",
+              "priority": "High"
+            },
+            {
+              "url": "https://www.example.org/sites/default/files/styles/large/public/2026-11/photo-1.jpg",
+              "sessionTargetType": "page",
+              "protocol": "h2",
+              "rendererStartTime": 60,
+              "networkRequestTime": 61,
+              "networkEndTime": 140,
+              "finished": true,
+              "transferSize": 12000,
+              "resourceSize": 40000,
+              "statusCode": 200,
+              "mimeType": "text/html",
+              "resourceType": "Document",
+              "priority": "High"
+            },
+            {
+              "url": "https://fonts.example.net/css2?family=Public+Sans",
+              "sessionTargetType": "page",
+              "protocol": "h2",
+              "rendererStartTime": 72,
+              "networkRequestTime": 73,
+              "networkEndTime": 152,
+              "finished": true,
+              "transferSize": 12000,
+              "resourceSize": 40000,
+              "statusCode": 200,
+              "mimeType": "text/html",
+              "resourceType": "Document",
+              "priority": "High"
+            }
+          ]
+        }
+      },
+      "js-libraries": {
+        "id": "js-libraries",
+        "title": "Detected JavaScript libraries",
+        "description": "All front-end JavaScript libraries detected on the page.",
+        "score": 1,
+        "scoreDisplayMode": "informative",
+        "details": {
+          "type": "table",
+          "headings": [
+            {
+              "key": "name",
+              "valueType": "text",
+              "label": "Name"
+            },
+            {
+              "key": "version",
+              "valueType": "text",
+              "label": "Version"
+            }
+          ],
+          "items": [
+            {
+              "name": "jQuery",
+              "version": "3.7.1",
+              "npm": "jquery"
+            },
+            {
+              "name": "Drupal",
+              "version": null
+            }
+          ],
+          "debugData": {
+            "type": "debugdata",
+            "stacks": [
+              {
+                "id": "jquery",
+                "version": "3.7.1"
+              },
+              {
+                "id": "drupal",
+                "version": null
+              }
+            ]
+          }
+        }
+      }
+    },
+    "categories": {
+      "accessibility": {
+        "id": "accessibility",
+        "title": "Accessibility",
+        "description": "These checks highlight opportunities to improve the accessibility of your web app.",
+        "manualDescription": "These items address areas which an automated testing tool cannot cover.",
+        "score": 0.71,
+        "auditRefs": [
+          {
+            "id": "color-contrast",
+            "weight": 7,
+            "group": "a11y-color-contrast"
+          },
+          {
+            "id": "image-alt",
+            "weight": 10,
+            "group": "a11y-names-labels"
+          },
+          {
+            "id": "link-name",
+            "weight": 7,
+            "group": "a11y-names-labels"
+          },
+          {
+            "id": "button-name",
+            "weight": 10,
+            "group": "a11y-names-labels"
+          },
+          {
+            "id": "label",
+            "weight": 7,
+            "group": "a11y-names-labels"
+          },
+          {
+            "id": "select-name",
+            "weight": 7,
+            "group": "a11y-names-labels"
+          },
+          {
+            "id": "frame-title",
+            "weight": 7,
+            "group": "a11y-names-labels"
+          },
+          {
+            "id": "document-title",
+            "weight": 7,
+            "group": "a11y-names-labels"
+          },
+          {
+            "id": "heading-order",
+            "weight": 3,
+            "group": "a11y-navigation"
+          },
+          {
+            "id": "bypass",
+            "weight": 7,
+            "group": "a11y-navigation"
+          },
+          {
+            "id": "tabindex",
+            "weight": 7,
+            "group": "a11y-navigation"
+          },
+          {
+            "id": "skip-link",
+            "weight": 3,
+            "group": "a11y-names-labels"
+          },
+          {
+            "id": "html-has-lang",
+            "weight": 7,
+            "group": "a11y-language"
+          },
+          {
+            "id": "html-lang-valid",
+            "weight": 7,
+            "group": "a11y-language"
+          },
+          {
+            "id": "valid-lang",
+            "weight": 7,
+            "group": "a11y-language"
+          },
+          {
+            "id": "aria-allowed-attr",
+            "weight": 10,
+            "group": "a11y-aria"
+          },
+          {
+            "id": "aria-hidden-focus",
+            "weight": 7,
+            "group": "a11y-aria"
+          },
+          {
+            "id": "aria-valid-attr-value",
+            "weight": 10,
+            "group": "a11y-aria"
+          },
+          {
+            "id": "aria-required-children",
+            "weight": 10,
+            "group": "a11y-aria"
+          },
+          {
+            "id": "list",
+            "weight": 7,
+            "group": "a11y-tables-lists"
+          },
+          {
+            "id": "listitem",
+            "weight": 7,
+            "group": "a11y-tables-lists"
+          },
+          {
+            "id": "td-headers-attr",
+            "weight": 7,
+            "group": "a11y-tables-lists"
+          },
+          {
+            "id": "video-caption",
+            "weight": 10,
+            "group": "a11y-audio-video"
+          },
+          {
+            "id": "meta-viewport",
+            "weight": 10,
+            "group": "a11y-best-practices"
+          },
+          {
+            "id": "target-size",
+            "weight": 7,
+            "group": "a11y-best-practices"
+          },
+          {
+            "id": "table-duplicate-name",
+            "weight": 1,
+            "group": "a11y-tables-lists"
+          },
+          {
+            "id": "identical-links-same-purpose",
+            "weight": 0,
+            "group": "hidden"
+          },
+          {
+            "id": "focusable-controls",
+            "weight": 0
+          },
+          {
+            "id": "interactive-element-affordance",
+            "weight": 0
+          },
+          {
+            "id": "logical-tab-order",
+            "weight": 0
+          },
+          {
+            "id": "visual-order-follows-dom",
+            "weight": 0
+          },
+          {
+            "id": "focus-traps",
+            "weight": 0
+          },
+          {
+            "id": "managed-focus",
+            "weight": 0
+          },
+          {
+            "id": "use-landmarks",
+            "weight": 0
+          },
+          {
+            "id": "offscreen-content-hidden",
+            "weight": 0
+          },
+          {
+            "id": "custom-controls-labels",
+            "weight": 0
+          },
+          {
+            "id": "custom-controls-roles",
+            "weight": 0
+          }
+        ]
+      },
+      "best-practices": {
+        "id": "best-practices",
+        "title": "Best Practices",
+        "score": 0.78,
+        "auditRefs": [
+          {
+            "id": "js-libraries",
+            "weight": 0,
+            "group": "best-practices-general"
+          }
+        ]
+      },
+      "performance": {
+        "id": "performance",
+        "title": "Performance",
+        "score": 0.64,
+        "auditRefs": [
+          {
+            "id": "network-requests",
+            "weight": 0,
+            "group": "hidden"
+          }
+        ]
+      }
+    },
+    "categoryGroups": {
+      "a11y-names-labels": {
+        "title": "Names and labels",
+        "description": "..."
+      },
+      "a11y-color-contrast": {
+        "title": "Contrast",
+        "description": "..."
+      }
+    },
+    "timing": {
+      "total": 14890.2
+    },
+    "stackPacks": [
+      {
+        "id": "drupal",
+        "title": "Drupal",
+        "iconDataURL": "data:image/svg+xml,%3Csvg/%3E",
+        "descriptions": {
+          "unused-css-rules": "..."
+        }
+      }
+    ]
+  },
+  "analysisUTCTimestamp": "2026-12-28T15:04:11.512Z"
+}

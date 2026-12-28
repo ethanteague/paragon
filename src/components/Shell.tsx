@@ -12,6 +12,7 @@ export const PHONE_HREF = 'tel:9419151811';
 
 const nav = [
   { href: '/drupal-10', label: 'Drupal 10 to 11' },
+  { href: '/check', label: 'Free site check' },
   { href: '/ai', label: 'AI' },
   { href: '/services', label: 'Services' },
   { href: '/work', label: 'Work' },
@@ -164,6 +165,22 @@ export const Steps = ({ items }: { items: string[][] }) => (
       </li>
     ))}
   </ol>
+);
+
+export const linkClass =
+  'font-medium text-primary-700 underline underline-offset-4';
+
+export const buttonClass =
+  'inline-block rounded border border-transparent bg-slate-900 px-5 py-3 font-medium text-white hover:bg-slate-700';
+
+export const CheckButton = ({
+  label = 'Check your site free',
+}: {
+  label?: string;
+}) => (
+  <Link href="/check">
+    <a className={buttonClass}>{label}</a>
+  </Link>
 );
 
 export const ContactBand = ({ heading }: { heading: string }) => (

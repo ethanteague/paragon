@@ -1,0 +1,976 @@
+{
+  "_fixture": "TEST FIXTURE. Written by hand in the shape of a PageSpeed Insights v5 answer. The site is made up. This is not a recording of a real site and it is not shipped in any page.",
+  "captchaResult": "CAPTCHA_NOT_NEEDED",
+  "kind": "pagespeedonline#result",
+  "id": "https://old.example.org/",
+  "loadingExperience": {
+    "initial_url": "https://old.example.org/"
+  },
+  "lighthouseResult": {
+    "requestedUrl": "https://old.example.org/",
+    "finalUrl": "https://old.example.org/",
+    "mainDocumentUrl": "https://old.example.org/",
+    "finalDisplayedUrl": "https://old.example.org/",
+    "lighthouseVersion": "12.8.2",
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/137.0.0.0 Safari/537.36",
+    "fetchTime": "2026-12-28T15:10:40.100Z",
+    "environment": {
+      "networkUserAgent": "",
+      "hostUserAgent": "",
+      "benchmarkIndex": 1500
+    },
+    "runWarnings": [],
+    "configSettings": {
+      "emulatedFormFactor": "desktop",
+      "formFactor": "desktop",
+      "locale": "en-US",
+      "onlyCategories": ["accessibility", "best-practices", "performance"],
+      "channel": "lr"
+    },
+    "audits": {
+      "color-contrast": {
+        "id": "color-contrast",
+        "title": "Lighthouse title for `color-contrast`",
+        "description": "...",
+        "score": 0,
+        "scoreDisplayMode": "binary",
+        "details": {
+          "type": "table",
+          "headings": [
+            {
+              "key": "node",
+              "valueType": "node",
+              "label": "Failing Elements"
+            }
+          ],
+          "items": [
+            {
+              "node": {
+                "type": "node",
+                "lhId": "1-190-X",
+                "path": "1,HTML,1,BODY,0,DIV",
+                "selector": "#footer a:nth-child(1)",
+                "boundingRect": {
+                  "top": 10,
+                  "bottom": 40,
+                  "left": 10,
+                  "right": 200,
+                  "width": 190,
+                  "height": 30
+                },
+                "snippet": "<a href=\"/node/10\">Footer link 1</a>",
+                "nodeLabel": "Footer link 1",
+                "explanation": "Fix any of the following: ..."
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "1-190-X",
+                "path": "1,HTML,1,BODY,0,DIV",
+                "selector": "#footer a:nth-child(2)",
+                "boundingRect": {
+                  "top": 10,
+                  "bottom": 40,
+                  "left": 10,
+                  "right": 200,
+                  "width": 190,
+                  "height": 30
+                },
+                "snippet": "<a href=\"/node/11\">Footer link 2</a>",
+                "nodeLabel": "Footer link 2",
+                "explanation": "Fix any of the following: ..."
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "1-190-X",
+                "path": "1,HTML,1,BODY,0,DIV",
+                "selector": "#footer a:nth-child(3)",
+                "boundingRect": {
+                  "top": 10,
+                  "bottom": 40,
+                  "left": 10,
+                  "right": 200,
+                  "width": 190,
+                  "height": 30
+                },
+                "snippet": "<a href=\"/node/12\">Footer link 3</a>",
+                "nodeLabel": "Footer link 3",
+                "explanation": "Fix any of the following: ..."
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "1-190-X",
+                "path": "1,HTML,1,BODY,0,DIV",
+                "selector": "#footer a:nth-child(4)",
+                "boundingRect": {
+                  "top": 10,
+                  "bottom": 40,
+                  "left": 10,
+                  "right": 200,
+                  "width": 190,
+                  "height": 30
+                },
+                "snippet": "<a href=\"/node/13\">Footer link 4</a>",
+                "nodeLabel": "Footer link 4",
+                "explanation": "Fix any of the following: ..."
+              }
+            }
+          ],
+          "debugData": {
+            "type": "debugdata",
+            "impact": "serious",
+            "tags": ["cat.color", "wcag2aa"]
+          }
+        }
+      },
+      "image-alt": {
+        "id": "image-alt",
+        "title": "image-alt",
+        "description": "...",
+        "score": 1,
+        "scoreDisplayMode": "binary",
+        "details": {
+          "type": "table",
+          "headings": [],
+          "items": []
+        }
+      },
+      "link-name": {
+        "id": "link-name",
+        "title": "link-name",
+        "description": "...",
+        "score": 1,
+        "scoreDisplayMode": "binary",
+        "details": {
+          "type": "table",
+          "headings": [],
+          "items": []
+        }
+      },
+      "button-name": {
+        "id": "button-name",
+        "title": "button-name",
+        "description": "...",
+        "score": 1,
+        "scoreDisplayMode": "binary",
+        "details": {
+          "type": "table",
+          "headings": [],
+          "items": []
+        }
+      },
+      "label": {
+        "id": "label",
+        "title": "label",
+        "description": "...",
+        "score": 1,
+        "scoreDisplayMode": "binary",
+        "details": {
+          "type": "table",
+          "headings": [],
+          "items": []
+        }
+      },
+      "select-name": {
+        "id": "select-name",
+        "title": "select-name",
+        "description": "...",
+        "score": 1,
+        "scoreDisplayMode": "binary",
+        "details": {
+          "type": "table",
+          "headings": [],
+          "items": []
+        }
+      },
+      "frame-title": {
+        "id": "frame-title",
+        "title": "frame-title",
+        "description": "...",
+        "score": 1,
+        "scoreDisplayMode": "binary",
+        "details": {
+          "type": "table",
+          "headings": [],
+          "items": []
+        }
+      },
+      "document-title": {
+        "id": "document-title",
+        "title": "document-title",
+        "description": "...",
+        "score": 1,
+        "scoreDisplayMode": "binary",
+        "details": {
+          "type": "table",
+          "headings": [],
+          "items": []
+        }
+      },
+      "heading-order": {
+        "id": "heading-order",
+        "title": "heading-order",
+        "description": "...",
+        "score": 1,
+        "scoreDisplayMode": "binary",
+        "details": {
+          "type": "table",
+          "headings": [],
+          "items": []
+        }
+      },
+      "bypass": {
+        "id": "bypass",
+        "title": "Lighthouse title for `bypass`",
+        "description": "...",
+        "score": 0,
+        "scoreDisplayMode": "binary",
+        "details": {
+          "type": "table",
+          "headings": [
+            {
+              "key": "node",
+              "valueType": "node",
+              "label": "Failing Elements"
+            }
+          ],
+          "items": [
+            {
+              "node": {
+                "type": "node",
+                "lhId": "1-71-X",
+                "path": "1,HTML,1,BODY,0,DIV",
+                "selector": "html",
+                "boundingRect": {
+                  "top": 10,
+                  "bottom": 40,
+                  "left": 10,
+                  "right": 200,
+                  "width": 190,
+                  "height": 30
+                },
+                "snippet": "<html xmlns=\"http://www.w3.org/1999/xhtml\">",
+                "nodeLabel": "html",
+                "explanation": "Fix any of the following: ..."
+              }
+            }
+          ],
+          "debugData": {
+            "type": "debugdata",
+            "impact": "serious",
+            "tags": ["cat.color", "wcag2aa"]
+          }
+        }
+      },
+      "tabindex": {
+        "id": "tabindex",
+        "title": "tabindex",
+        "description": "...",
+        "score": 1,
+        "scoreDisplayMode": "binary",
+        "details": {
+          "type": "table",
+          "headings": [],
+          "items": []
+        }
+      },
+      "skip-link": {
+        "id": "skip-link",
+        "title": "skip-link",
+        "description": "...",
+        "score": 1,
+        "scoreDisplayMode": "binary",
+        "details": {
+          "type": "table",
+          "headings": [],
+          "items": []
+        }
+      },
+      "html-has-lang": {
+        "id": "html-has-lang",
+        "title": "Lighthouse title for `html-has-lang`",
+        "description": "...",
+        "score": 0,
+        "scoreDisplayMode": "binary",
+        "details": {
+          "type": "table",
+          "headings": [
+            {
+              "key": "node",
+              "valueType": "node",
+              "label": "Failing Elements"
+            }
+          ],
+          "items": [
+            {
+              "node": {
+                "type": "node",
+                "lhId": "1-71-X",
+                "path": "1,HTML,1,BODY,0,DIV",
+                "selector": "html",
+                "boundingRect": {
+                  "top": 10,
+                  "bottom": 40,
+                  "left": 10,
+                  "right": 200,
+                  "width": 190,
+                  "height": 30
+                },
+                "snippet": "<html xmlns=\"http://www.w3.org/1999/xhtml\">",
+                "nodeLabel": "html",
+                "explanation": "Fix any of the following: ..."
+              }
+            }
+          ],
+          "debugData": {
+            "type": "debugdata",
+            "impact": "serious",
+            "tags": ["cat.color", "wcag2aa"]
+          }
+        }
+      },
+      "html-lang-valid": {
+        "id": "html-lang-valid",
+        "title": "html-lang-valid",
+        "description": "...",
+        "score": 1,
+        "scoreDisplayMode": "binary",
+        "details": {
+          "type": "table",
+          "headings": [],
+          "items": []
+        }
+      },
+      "valid-lang": {
+        "id": "valid-lang",
+        "title": "valid-lang",
+        "description": "...",
+        "score": 1,
+        "scoreDisplayMode": "binary",
+        "details": {
+          "type": "table",
+          "headings": [],
+          "items": []
+        }
+      },
+      "aria-allowed-attr": {
+        "id": "aria-allowed-attr",
+        "title": "aria-allowed-attr",
+        "description": "...",
+        "score": 1,
+        "scoreDisplayMode": "binary",
+        "details": {
+          "type": "table",
+          "headings": [],
+          "items": []
+        }
+      },
+      "aria-hidden-focus": {
+        "id": "aria-hidden-focus",
+        "title": "aria-hidden-focus",
+        "description": "...",
+        "score": 1,
+        "scoreDisplayMode": "binary",
+        "details": {
+          "type": "table",
+          "headings": [],
+          "items": []
+        }
+      },
+      "aria-valid-attr-value": {
+        "id": "aria-valid-attr-value",
+        "title": "aria-valid-attr-value",
+        "description": "...",
+        "score": 1,
+        "scoreDisplayMode": "binary",
+        "details": {
+          "type": "table",
+          "headings": [],
+          "items": []
+        }
+      },
+      "aria-required-children": {
+        "id": "aria-required-children",
+        "title": "aria-required-children",
+        "description": "...",
+        "score": 1,
+        "scoreDisplayMode": "binary",
+        "details": {
+          "type": "table",
+          "headings": [],
+          "items": []
+        }
+      },
+      "list": {
+        "id": "list",
+        "title": "list",
+        "description": "...",
+        "score": 1,
+        "scoreDisplayMode": "binary",
+        "details": {
+          "type": "table",
+          "headings": [],
+          "items": []
+        }
+      },
+      "listitem": {
+        "id": "listitem",
+        "title": "listitem",
+        "description": "...",
+        "score": 1,
+        "scoreDisplayMode": "binary",
+        "details": {
+          "type": "table",
+          "headings": [],
+          "items": []
+        }
+      },
+      "td-headers-attr": {
+        "id": "td-headers-attr",
+        "title": "td-headers-attr",
+        "description": "...",
+        "score": 1,
+        "scoreDisplayMode": "binary",
+        "details": {
+          "type": "table",
+          "headings": [],
+          "items": []
+        }
+      },
+      "video-caption": {
+        "id": "video-caption",
+        "title": "video-caption",
+        "description": "...",
+        "score": null,
+        "scoreDisplayMode": "notApplicable"
+      },
+      "meta-viewport": {
+        "id": "meta-viewport",
+        "title": "meta-viewport",
+        "description": "...",
+        "score": 1,
+        "scoreDisplayMode": "binary",
+        "details": {
+          "type": "table",
+          "headings": [],
+          "items": []
+        }
+      },
+      "target-size": {
+        "id": "target-size",
+        "title": "target-size",
+        "description": "...",
+        "score": 1,
+        "scoreDisplayMode": "binary",
+        "details": {
+          "type": "table",
+          "headings": [],
+          "items": []
+        }
+      },
+      "table-duplicate-name": {
+        "id": "table-duplicate-name",
+        "title": "table-duplicate-name",
+        "description": "...",
+        "score": 1,
+        "scoreDisplayMode": "binary",
+        "details": {
+          "type": "table",
+          "headings": [],
+          "items": []
+        }
+      },
+      "identical-links-same-purpose": {
+        "id": "identical-links-same-purpose",
+        "title": "identical-links-same-purpose",
+        "description": "...",
+        "score": 1,
+        "scoreDisplayMode": "binary",
+        "details": {
+          "type": "table",
+          "headings": [],
+          "items": []
+        }
+      },
+      "focusable-controls": {
+        "id": "focusable-controls",
+        "title": "Manual check: focusable-controls",
+        "description": "...",
+        "score": null,
+        "scoreDisplayMode": "manual"
+      },
+      "interactive-element-affordance": {
+        "id": "interactive-element-affordance",
+        "title": "Manual check: interactive-element-affordance",
+        "description": "...",
+        "score": null,
+        "scoreDisplayMode": "manual"
+      },
+      "logical-tab-order": {
+        "id": "logical-tab-order",
+        "title": "Manual check: logical-tab-order",
+        "description": "...",
+        "score": null,
+        "scoreDisplayMode": "manual"
+      },
+      "visual-order-follows-dom": {
+        "id": "visual-order-follows-dom",
+        "title": "Manual check: visual-order-follows-dom",
+        "description": "...",
+        "score": null,
+        "scoreDisplayMode": "manual"
+      },
+      "focus-traps": {
+        "id": "focus-traps",
+        "title": "Manual check: focus-traps",
+        "description": "...",
+        "score": null,
+        "scoreDisplayMode": "manual"
+      },
+      "managed-focus": {
+        "id": "managed-focus",
+        "title": "Manual check: managed-focus",
+        "description": "...",
+        "score": null,
+        "scoreDisplayMode": "manual"
+      },
+      "use-landmarks": {
+        "id": "use-landmarks",
+        "title": "Manual check: use-landmarks",
+        "description": "...",
+        "score": null,
+        "scoreDisplayMode": "manual"
+      },
+      "offscreen-content-hidden": {
+        "id": "offscreen-content-hidden",
+        "title": "Manual check: offscreen-content-hidden",
+        "description": "...",
+        "score": null,
+        "scoreDisplayMode": "manual"
+      },
+      "custom-controls-labels": {
+        "id": "custom-controls-labels",
+        "title": "Manual check: custom-controls-labels",
+        "description": "...",
+        "score": null,
+        "scoreDisplayMode": "manual"
+      },
+      "custom-controls-roles": {
+        "id": "custom-controls-roles",
+        "title": "Manual check: custom-controls-roles",
+        "description": "...",
+        "score": null,
+        "scoreDisplayMode": "manual"
+      },
+      "network-requests": {
+        "id": "network-requests",
+        "title": "Network Requests",
+        "description": "Lists the network requests that were made during page load.",
+        "score": 1,
+        "scoreDisplayMode": "informative",
+        "details": {
+          "type": "table",
+          "headings": [
+            {
+              "key": "url",
+              "valueType": "url",
+              "label": "URL"
+            }
+          ],
+          "items": [
+            {
+              "url": "https://old.example.org/",
+              "sessionTargetType": "page",
+              "protocol": "h2",
+              "rendererStartTime": 0,
+              "networkRequestTime": 1,
+              "networkEndTime": 80,
+              "finished": true,
+              "transferSize": 12000,
+              "resourceSize": 40000,
+              "statusCode": 200,
+              "mimeType": "text/html",
+              "resourceType": "Document",
+              "priority": "High"
+            },
+            {
+              "url": "https://old.example.org/modules/system/system.base.css?qx1a2b",
+              "sessionTargetType": "page",
+              "protocol": "h2",
+              "rendererStartTime": 12,
+              "networkRequestTime": 13,
+              "networkEndTime": 92,
+              "finished": true,
+              "transferSize": 12000,
+              "resourceSize": 40000,
+              "statusCode": 200,
+              "mimeType": "text/css",
+              "resourceType": "Stylesheet",
+              "priority": "High"
+            },
+            {
+              "url": "https://old.example.org/sites/all/themes/oldtheme/css/style.css?qx1a2b",
+              "sessionTargetType": "page",
+              "protocol": "h2",
+              "rendererStartTime": 24,
+              "networkRequestTime": 25,
+              "networkEndTime": 104,
+              "finished": true,
+              "transferSize": 12000,
+              "resourceSize": 40000,
+              "statusCode": 200,
+              "mimeType": "text/css",
+              "resourceType": "Stylesheet",
+              "priority": "High"
+            },
+            {
+              "url": "https://old.example.org/misc/jquery.js?v=1.4.4",
+              "sessionTargetType": "page",
+              "protocol": "h2",
+              "rendererStartTime": 36,
+              "networkRequestTime": 37,
+              "networkEndTime": 116,
+              "finished": true,
+              "transferSize": 12000,
+              "resourceSize": 40000,
+              "statusCode": 200,
+              "mimeType": "application/javascript",
+              "resourceType": "Script",
+              "priority": "High"
+            },
+            {
+              "url": "https://old.example.org/misc/jquery.once.js?v=1.2",
+              "sessionTargetType": "page",
+              "protocol": "h2",
+              "rendererStartTime": 48,
+              "networkRequestTime": 49,
+              "networkEndTime": 128,
+              "finished": true,
+              "transferSize": 12000,
+              "resourceSize": 40000,
+              "statusCode": 200,
+              "mimeType": "application/javascript",
+              "resourceType": "Script",
+              "priority": "High"
+            },
+            {
+              "url": "https://old.example.org/misc/drupal.js?qx1a2b",
+              "sessionTargetType": "page",
+              "protocol": "h2",
+              "rendererStartTime": 60,
+              "networkRequestTime": 61,
+              "networkEndTime": 140,
+              "finished": true,
+              "transferSize": 12000,
+              "resourceSize": 40000,
+              "statusCode": 200,
+              "mimeType": "application/javascript",
+              "resourceType": "Script",
+              "priority": "High"
+            },
+            {
+              "url": "https://old.example.org/sites/default/files/logo.png",
+              "sessionTargetType": "page",
+              "protocol": "h2",
+              "rendererStartTime": 72,
+              "networkRequestTime": 73,
+              "networkEndTime": 152,
+              "finished": true,
+              "transferSize": 12000,
+              "resourceSize": 40000,
+              "statusCode": 200,
+              "mimeType": "text/html",
+              "resourceType": "Document",
+              "priority": "High"
+            }
+          ]
+        }
+      },
+      "js-libraries": {
+        "id": "js-libraries",
+        "title": "Detected JavaScript libraries",
+        "description": "All front-end JavaScript libraries detected on the page.",
+        "score": 1,
+        "scoreDisplayMode": "informative",
+        "details": {
+          "type": "table",
+          "headings": [
+            {
+              "key": "name",
+              "valueType": "text",
+              "label": "Name"
+            },
+            {
+              "key": "version",
+              "valueType": "text",
+              "label": "Version"
+            }
+          ],
+          "items": [
+            {
+              "name": "jQuery",
+              "version": "1.4.4",
+              "npm": "jquery"
+            },
+            {
+              "name": "Drupal",
+              "version": null
+            }
+          ],
+          "debugData": {
+            "type": "debugdata",
+            "stacks": [
+              {
+                "id": "jquery",
+                "version": "1.4.4"
+              },
+              {
+                "id": "drupal",
+                "version": null
+              }
+            ]
+          }
+        }
+      }
+    },
+    "categories": {
+      "accessibility": {
+        "id": "accessibility",
+        "title": "Accessibility",
+        "description": "These checks highlight opportunities to improve the accessibility of your web app.",
+        "manualDescription": "These items address areas which an automated testing tool cannot cover.",
+        "score": 0.83,
+        "auditRefs": [
+          {
+            "id": "color-contrast",
+            "weight": 7,
+            "group": "a11y-color-contrast"
+          },
+          {
+            "id": "image-alt",
+            "weight": 10,
+            "group": "a11y-names-labels"
+          },
+          {
+            "id": "link-name",
+            "weight": 7,
+            "group": "a11y-names-labels"
+          },
+          {
+            "id": "button-name",
+            "weight": 10,
+            "group": "a11y-names-labels"
+          },
+          {
+            "id": "label",
+            "weight": 7,
+            "group": "a11y-names-labels"
+          },
+          {
+            "id": "select-name",
+            "weight": 7,
+            "group": "a11y-names-labels"
+          },
+          {
+            "id": "frame-title",
+            "weight": 7,
+            "group": "a11y-names-labels"
+          },
+          {
+            "id": "document-title",
+            "weight": 7,
+            "group": "a11y-names-labels"
+          },
+          {
+            "id": "heading-order",
+            "weight": 3,
+            "group": "a11y-navigation"
+          },
+          {
+            "id": "bypass",
+            "weight": 7,
+            "group": "a11y-navigation"
+          },
+          {
+            "id": "tabindex",
+            "weight": 7,
+            "group": "a11y-navigation"
+          },
+          {
+            "id": "skip-link",
+            "weight": 3,
+            "group": "a11y-names-labels"
+          },
+          {
+            "id": "html-has-lang",
+            "weight": 7,
+            "group": "a11y-language"
+          },
+          {
+            "id": "html-lang-valid",
+            "weight": 7,
+            "group": "a11y-language"
+          },
+          {
+            "id": "valid-lang",
+            "weight": 7,
+            "group": "a11y-language"
+          },
+          {
+            "id": "aria-allowed-attr",
+            "weight": 10,
+            "group": "a11y-aria"
+          },
+          {
+            "id": "aria-hidden-focus",
+            "weight": 7,
+            "group": "a11y-aria"
+          },
+          {
+            "id": "aria-valid-attr-value",
+            "weight": 10,
+            "group": "a11y-aria"
+          },
+          {
+            "id": "aria-required-children",
+            "weight": 10,
+            "group": "a11y-aria"
+          },
+          {
+            "id": "list",
+            "weight": 7,
+            "group": "a11y-tables-lists"
+          },
+          {
+            "id": "listitem",
+            "weight": 7,
+            "group": "a11y-tables-lists"
+          },
+          {
+            "id": "td-headers-attr",
+            "weight": 7,
+            "group": "a11y-tables-lists"
+          },
+          {
+            "id": "video-caption",
+            "weight": 10,
+            "group": "a11y-audio-video"
+          },
+          {
+            "id": "meta-viewport",
+            "weight": 10,
+            "group": "a11y-best-practices"
+          },
+          {
+            "id": "target-size",
+            "weight": 7,
+            "group": "a11y-best-practices"
+          },
+          {
+            "id": "table-duplicate-name",
+            "weight": 1,
+            "group": "a11y-tables-lists"
+          },
+          {
+            "id": "identical-links-same-purpose",
+            "weight": 0,
+            "group": "hidden"
+          },
+          {
+            "id": "focusable-controls",
+            "weight": 0
+          },
+          {
+            "id": "interactive-element-affordance",
+            "weight": 0
+          },
+          {
+            "id": "logical-tab-order",
+            "weight": 0
+          },
+          {
+            "id": "visual-order-follows-dom",
+            "weight": 0
+          },
+          {
+            "id": "focus-traps",
+            "weight": 0
+          },
+          {
+            "id": "managed-focus",
+            "weight": 0
+          },
+          {
+            "id": "use-landmarks",
+            "weight": 0
+          },
+          {
+            "id": "offscreen-content-hidden",
+            "weight": 0
+          },
+          {
+            "id": "custom-controls-labels",
+            "weight": 0
+          },
+          {
+            "id": "custom-controls-roles",
+            "weight": 0
+          }
+        ]
+      },
+      "best-practices": {
+        "id": "best-practices",
+        "title": "Best Practices",
+        "score": 0.78,
+        "auditRefs": [
+          {
+            "id": "js-libraries",
+            "weight": 0,
+            "group": "best-practices-general"
+          }
+        ]
+      },
+      "performance": {
+        "id": "performance",
+        "title": "Performance",
+        "score": 0.64,
+        "auditRefs": [
+          {
+            "id": "network-requests",
+            "weight": 0,
+            "group": "hidden"
+          }
+        ]
+      }
+    },
+    "categoryGroups": {
+      "a11y-names-labels": {
+        "title": "Names and labels",
+        "description": "..."
+      },
+      "a11y-color-contrast": {
+        "title": "Contrast",
+        "description": "..."
+      }
+    },
+    "timing": {
+      "total": 14890.2
+    },
+    "stackPacks": [
+      {
+        "id": "drupal",
+        "title": "Drupal",
+        "iconDataURL": "data:image/svg+xml,%3Csvg/%3E",
+        "descriptions": {
+          "unused-css-rules": "..."
+        }
+      }
+    ]
+  },
+  "analysisUTCTimestamp": "2026-12-28T15:10:40.100Z"
+}
