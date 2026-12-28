@@ -138,11 +138,10 @@ const Texas = () => (
     <Block label="Work like this">
       <Heading>Work like this</Heading>
       <p className="mt-4 max-w-2xl text-slate-700">
-        Paragon built the Drupal site of a public health program for a
-        university and a state health agency, moved it to Drupal 11 and supports
-        it today. Ethan also fixes accessibility problems in the templates and
-        content of a state court system&apos;s Drupal site, as a subcontractor
-        to another firm.
+        Ethan fixes accessibility problems in the templates and content of a
+        state court system&apos;s Drupal site, as a subcontractor to another
+        firm. He did the same for a group of university research lab sites, in
+        many rounds of review.
       </p>
       <p className="mt-3 text-slate-700">
         <Link href="/work">

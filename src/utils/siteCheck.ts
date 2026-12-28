@@ -115,7 +115,13 @@ export const problemOf = (status: number, body: unknown): Problem => {
   if (status === 429 || asText(error.status) === 'RESOURCE_EXHAUSTED') {
     return 'quota';
   }
-  if (status === 400 || /Lighthouse returned error/i.test(message)) {
+  // A wrong or restricted API key also answers 400 or 403. That is not the
+  // visitor's address, so it must not say "check the spelling".
+  const aboutKey = /api key|referer|referrer/i.test(message);
+  if (
+    /Lighthouse returned error/i.test(message) ||
+    (status === 400 && !aboutKey)
+  ) {
     return 'unreachable';
   }
   return 'other';
@@ -148,8 +154,11 @@ const exampleOf = (item: Json): string => {
   const snippet = plain(asText(node.snippet));
   // Lighthouse falls back to a selector such as "a.icon" when the element has
   // no text. The HTML says more than that.
-  const worded = label.indexOf(' ') !== -1 || !/^[a-z][\w#.>:-]*$/i.test(label);
-  return shorten((worded && label) || snippet || label, 120);
+  const selector =
+    /^[a-z][a-z0-9]*$/.test(label) ||
+    /^[a-z][^\s]*[.#[][^\s]*$/.test(label) ||
+    / > /.test(label);
+  return shorten((!selector && label) || snippet || label, 120);
 };
 
 // --- Platform ---------------------------------------------------------------

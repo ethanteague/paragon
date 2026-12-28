@@ -39,7 +39,7 @@ type NextStep = {
 
 const problemWords: Record<Problem, string> = {
   quota:
-    "Google's free testing tool has reached its limit for today, so the check did not run.",
+    "Google's free testing tool is not taking checks right now, so the check did not run.",
   unreachable:
     "Google's testing tool could not load that address. Check the spelling. Some sites also block automated visitors.",
   timeout: 'The check took too long, so we stopped it.',
