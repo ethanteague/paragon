@@ -94,6 +94,7 @@ export type Summary = {
   could_not_check_total: number;
   platform_only: number;
   left_out_other_types: number;
+  left_out_sub_sites: number;
   unreadable_files: number;
   rule: {
     standard: string;

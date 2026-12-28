@@ -9,6 +9,13 @@ These files are written by a tool that is kept outside this repository
 - `states/<st>.json`: the checked sites of one state
 - `settings.json`: **the one switch.** It is yours and the export keeps it.
 
+## Which sites are in the data
+
+Only finished accessibility checks of the home page of a registered City or
+County `.gov` domain. Left out: sub-sites (an address in front of the
+registered one, such as a video or payments site), error pages and empty pages,
+and sites where only the platform was read.
+
 ## The switch
 
 `settings.json` holds `"indexTownPages": false`. While it is `false`:

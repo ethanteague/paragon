@@ -1,6 +1,7 @@
 import { GetStaticPaths, GetStaticProps } from 'next';
 import Link from 'next/link';
 
+import { PriceList } from '../../components/PriceList';
 import { ReportForm } from '../../components/ReportForm';
 import {
   Block,
@@ -10,6 +11,7 @@ import {
   linkClass,
   Shell,
 } from '../../components/Shell';
+import { prices, priceWords } from '../../content/prices';
 import { AppConfig } from '../../utils/AppConfig';
 import { mailtoLink } from '../../utils/siteCheck';
 import {
@@ -196,6 +198,13 @@ const Town = ({
                 {site.page_withheld ? '' : ' It is named below.'}
               </p>
             )}
+            {site.page_kind === 'redirect_target' && (
+              <p className="mt-4 text-slate-700">
+                The home page address passes visitors on to another address. The
+                page at that address is the one checked.
+                {site.page_withheld ? '' : ' It is named below.'}
+              </p>
+            )}
             {site.page_withheld && (
               <p className="mt-4 break-words text-slate-700">
                 Site: {site.page}. The full address of the page is left out
@@ -259,25 +268,39 @@ const Town = ({
         </p>
 
         <div className="mt-8 max-w-3xl rounded border border-slate-900 bg-white p-6">
-          <h3 className="text-xl font-semibold text-slate-900">
-            Ask for a fixed price
-          </h3>
+          <h3 className="text-xl font-semibold text-slate-900">Fixed prices</h3>
           {drupal && (
-            <p className="mt-3 max-w-2xl text-slate-700">
-              This site looks like Drupal. Ethan fixes accessibility problems on
-              Drupal sites for one fixed price. You get the price in writing
-              after a free look at the site, and you decide then.
-            </p>
+            <>
+              <p className="mt-3 max-w-2xl text-slate-700">
+                This site looks like Drupal. Ethan checks and fixes
+                accessibility problems on Drupal sites for fixed prices.
+              </p>
+              <PriceList
+                items={
+                  stateCode === 'tx'
+                    ? [prices.check, prices.fix, prices.texas, prices.care]
+                    : [prices.check, prices.fix, prices.care]
+                }
+              />
+              <p className="mt-4 max-w-2xl text-slate-700">
+                You get the exact price in writing after a free look at the
+                site, and you decide then.
+              </p>
+            </>
           )}
           {!drupal && (
-            <p className="mt-3 max-w-2xl text-slate-700">
-              Paragon&apos;s fixed-price accessibility fix is for Drupal sites.{' '}
-              {identified
-                ? `This site looks like ${site.platform}, not Drupal.`
-                : 'The check could not tell what this site runs on.'}{' '}
-              You can still ask. Ethan tells you plainly if he can help, and
-              what to ask your web company if he cannot.
-            </p>
+            <>
+              <PriceList items={[prices.check]} />
+              <p className="mt-4 max-w-2xl text-slate-700">
+                The fixed-price accessibility fix ({priceWords(prices.fix)}) is
+                for Drupal sites.{' '}
+                {identified
+                  ? `This site looks like ${site.platform}, not Drupal.`
+                  : 'The check could not tell what this site runs on.'}{' '}
+                You can still ask. Ethan tells you plainly if he can help, and
+                what to ask your web company if he cannot.
+              </p>
+            </>
           )}
           <p className="mt-3 max-w-2xl text-slate-700">
             Fillable PDF forms are $10 a page on any kind of site.{' '}

@@ -1,6 +1,7 @@
 import { GetStaticProps } from 'next';
 import Link from 'next/link';
 
+import { PriceList } from '../../components/PriceList';
 import {
   Block,
   CheckButton,
@@ -11,6 +12,7 @@ import {
   Shell,
 } from '../../components/Shell';
 import { TownLookup } from '../../components/TownLookup';
+import { prices } from '../../content/prices';
 import { mailtoLink } from '../../utils/siteCheck';
 import {
   count,
@@ -314,6 +316,14 @@ const TownCheck = ({ summary }: Props) => {
               page yet.
             </li>
           )}
+          {summary.left_out_sub_sites > 0 && (
+            <li>
+              {summary.left_out_sub_sites.toLocaleString('en-US')} scan files
+              are for sub-sites of a town or county (an address in front of the
+              registered one, such as a video or payments site) and are left
+              out. A result page is for the registered address only.
+            </li>
+          )}
           {summary.left_out_other_types > 0 && (
             <li>
               {summary.left_out_other_types.toLocaleString('en-US')} scan files
@@ -392,6 +402,23 @@ const TownCheck = ({ summary }: Props) => {
             </div>
           )}
         </dl>
+      </Block>
+
+      <Block
+        className="bg-slate-50 border-t border-slate-200"
+        label="Fixed prices"
+      >
+        <Heading>Fixed prices</Heading>
+        <PriceList
+          items={[prices.check, prices.fix, prices.texas, prices.care]}
+        />
+        <p className="mt-4 max-w-2xl text-slate-700">
+          The fix and the care plan are for Drupal sites. You get the exact
+          price in writing after a free look at the site, and you decide then.{' '}
+          <Link href="/ada-title-ii">
+            <a className={linkClass}>See what we check and fix</a>
+          </Link>
+        </p>
       </Block>
 
       <ContactBand heading="Want a person to look at your site? Send us your web address." />

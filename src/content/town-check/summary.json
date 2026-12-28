@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-28T18:30:15Z",
+ "generated_at": "2026-12-28T21:05:00Z",
  "built": "December 28, 2026",
  "sample": false,
  "site_types": [
   "City",
   "County"
  ],
- "sites_checked": 933,
- "pages_checked": 933,
- "pages_dated_from": "December 1, 2026",
+ "sites_checked": 655,
+ "pages_checked": 655,
+ "pages_dated_from": "November 6, 2026",
  "pages_dated_to": "December 14, 2026",
  "run_from": "December 28, 2026",
  "run_to": "December 28, 2026",
@@ -23,120 +23,120 @@
     "axe-core 4.14.1"
    ],
    "not_checked_note": "colour contrast and every rule that depends on styles, layout, scripts or loaded files. The copy was read with its scripts removed and the network off, so parts a visitor never sees (hidden by the site's styles) can be counted",
-   "sites": 933,
-   "pages_checked": 933,
-   "pages_dated": "December 1, 2026 to December 14, 2026",
-   "with_issue": "542 of 933 (58%)",
+   "sites": 655,
+   "pages_checked": 655,
+   "pages_dated": "November 6, 2026 to December 14, 2026",
+   "with_issue": "412 of 655 (63%)",
    "issue_kinds": [
     {
      "label": "Links with no readable name",
-     "sites": "270 of 933 (29%)"
+     "sites": "235 of 655 (36%)"
     },
     {
      "label": "Screen reader hints (ARIA) used wrongly",
-     "sites": "154 of 933 (17%)"
+     "sites": "134 of 655 (20%)"
     },
     {
      "label": "Images with no text description",
-     "sites": "115 of 933 (12%)"
+     "sites": "83 of 655 (13%)"
     },
     {
      "label": "Buttons with no readable name",
-     "sites": "89 of 933 (10%)"
+     "sites": "76 of 655 (12%)"
     },
     {
      "label": "Lists marked up wrongly",
-     "sites": "76 of 933 (8%)"
-    },
-    {
-     "label": "Page language not stated",
-     "sites": "71 of 933 (8%)"
-    },
-    {
-     "label": "Zoom switched off on phones",
-     "sites": "58 of 933 (6%)"
-    },
-    {
-     "label": "Form fields with no label",
-     "sites": "52 of 933 (6%)"
+     "sites": "69 of 655 (11%)"
     },
     {
      "label": "Embedded frames with no title",
-     "sites": "45 of 933 (5%)"
+     "sites": "47 of 655 (7%)"
+    },
+    {
+     "label": "Zoom switched off on phones",
+     "sites": "37 of 655 (6%)"
+    },
+    {
+     "label": "Form fields with no label",
+     "sites": "35 of 655 (5%)"
+    },
+    {
+     "label": "Page language not stated",
+     "sites": "11 of 655 (2%)"
     },
     {
      "label": "Page has no title",
-     "sites": "22 of 933 (2%)"
+     "sites": "4 of 655 (1%)"
     }
    ],
    "spread": [
     {
      "label": "No issue found",
-     "sites": "391 of 933 (42%)"
+     "sites": "243 of 655 (37%)"
     },
     {
      "label": "1 or 2 kinds",
-     "sites": "436 of 933 (47%)"
+     "sites": "330 of 655 (50%)"
     },
     {
      "label": "3 to 5 kinds",
-     "sites": "102 of 933 (11%)"
+     "sites": "80 of 655 (12%)"
     },
     {
      "label": "6 or more kinds",
-     "sites": "4 of 933 (under 1%)"
+     "sites": "2 of 655 (under 1%)"
     }
    ],
    "by_population_class": [
     {
      "label": "Under 2,500",
-     "sites": 45,
-     "with_issue": "18 of 45 (40%)",
-     "median_kinds": "0"
+     "sites": 36,
+     "with_issue": "19 of 36 (53%)",
+     "median_kinds": "1"
     },
     {
      "label": "2,500 to 9,999",
-     "sites": 42,
-     "with_issue": "23 of 42 (55%)",
+     "sites": 46,
+     "with_issue": "24 of 46 (52%)",
      "median_kinds": "1"
     },
     {
      "label": "10,000 to 49,999",
-     "sites": 37,
-     "with_issue": "25 of 37 (68%)",
+     "sites": 38,
+     "with_issue": "21 of 38 (55%)",
      "median_kinds": "1"
     },
     {
      "label": "50,000 or more",
-     "sites": 785,
-     "with_issue": "469 of 785 (60%)",
+     "sites": 485,
+     "with_issue": "317 of 485 (65%)",
      "median_kinds": "1"
     },
     {
      "label": "Population not matched",
-     "sites": 24,
-     "with_issue": "7 of 24 (29%)",
-     "median_kinds": "0"
+     "sites": 50,
+     "with_issue": "31 of 50 (62%)",
+     "median_kinds": "1"
     }
    ],
    "by_rule_date": [
     {
      "label": "April 26, 2027",
-     "sites": 785,
-     "with_issue": "469 of 785 (60%)",
+     "sites": 485,
+     "with_issue": "317 of 485 (65%)",
      "median_kinds": "1"
     },
     {
      "label": "April 26, 2028",
-     "sites": 124,
-     "with_issue": "66 of 124 (53%)",
+     "sites": 120,
+     "with_issue": "64 of 120 (53%)",
      "median_kinds": "1"
     },
     {
      "label": "Rule date not worked out",
-     "sites": 24,
-     "with_issue": "7 of 24 (29%)",
-     "median_kinds": "0"
+     "sites": 50,
+     "with_issue": "31 of 50 (62%)",
+     "median_kinds": "1"
     }
    ]
   }
@@ -145,65 +145,78 @@
   {
    "code": "al",
    "name": "Alabama",
-   "sites": 21,
+   "sites": 16,
    "methods": [
     {
      "key": "axe-markup",
      "short": "stored copy, markup-only rules",
-     "sites": 21,
-     "with_issue": "10 of 21 (48%)"
+     "sites": 16,
+     "with_issue": "9 of 16 (56%)"
+    }
+   ]
+  },
+  {
+   "code": "ak",
+   "name": "Alaska",
+   "sites": 1,
+   "methods": [
+    {
+     "key": "axe-markup",
+     "short": "stored copy, markup-only rules",
+     "sites": 1,
+     "with_issue": "1 of 1"
     }
    ]
   },
   {
    "code": "az",
    "name": "Arizona",
-   "sites": 17,
+   "sites": 7,
    "methods": [
     {
      "key": "axe-markup",
      "short": "stored copy, markup-only rules",
-     "sites": 17,
-     "with_issue": "10 of 17 (59%)"
+     "sites": 7,
+     "with_issue": "6 of 7"
     }
    ]
   },
   {
    "code": "ar",
    "name": "Arkansas",
-   "sites": 15,
+   "sites": 11,
    "methods": [
     {
      "key": "axe-markup",
      "short": "stored copy, markup-only rules",
-     "sites": 15,
-     "with_issue": "9 of 15 (60%)"
+     "sites": 11,
+     "with_issue": "6 of 11 (55%)"
     }
    ]
   },
   {
    "code": "ca",
    "name": "California",
-   "sites": 91,
+   "sites": 54,
    "methods": [
     {
      "key": "axe-markup",
      "short": "stored copy, markup-only rules",
-     "sites": 91,
-     "with_issue": "58 of 91 (64%)"
+     "sites": 54,
+     "with_issue": "35 of 54 (65%)"
     }
    ]
   },
   {
    "code": "co",
    "name": "Colorado",
-   "sites": 17,
+   "sites": 14,
    "methods": [
     {
      "key": "axe-markup",
      "short": "stored copy, markup-only rules",
-     "sites": 17,
-     "with_issue": "5 of 17 (29%)"
+     "sites": 14,
+     "with_issue": "4 of 14 (29%)"
     }
    ]
   },
@@ -216,46 +229,46 @@
      "key": "axe-markup",
      "short": "stored copy, markup-only rules",
      "sites": 4,
-     "with_issue": "0 of 4"
+     "with_issue": "3 of 4"
     }
    ]
   },
   {
    "code": "de",
    "name": "Delaware",
-   "sites": 3,
+   "sites": 1,
    "methods": [
     {
      "key": "axe-markup",
      "short": "stored copy, markup-only rules",
-     "sites": 3,
-     "with_issue": "2 of 3"
+     "sites": 1,
+     "with_issue": "1 of 1"
     }
    ]
   },
   {
    "code": "fl",
    "name": "Florida",
-   "sites": 72,
+   "sites": 46,
    "methods": [
     {
      "key": "axe-markup",
      "short": "stored copy, markup-only rules",
-     "sites": 72,
-     "with_issue": "53 of 72 (74%)"
+     "sites": 46,
+     "with_issue": "39 of 46 (85%)"
     }
    ]
   },
   {
    "code": "ga",
    "name": "Georgia",
-   "sites": 31,
+   "sites": 24,
    "methods": [
     {
      "key": "axe-markup",
      "short": "stored copy, markup-only rules",
-     "sites": 31,
-     "with_issue": "13 of 31 (42%)"
+     "sites": 24,
+     "with_issue": "10 of 24 (42%)"
     }
    ]
   },
@@ -275,162 +288,45 @@
   {
    "code": "id",
    "name": "Idaho",
-   "sites": 3,
+   "sites": 2,
    "methods": [
     {
      "key": "axe-markup",
      "short": "stored copy, markup-only rules",
-     "sites": 3,
-     "with_issue": "2 of 3"
+     "sites": 2,
+     "with_issue": "1 of 2"
     }
    ]
   },
   {
    "code": "il",
    "name": "Illinois",
-   "sites": 28,
+   "sites": 16,
    "methods": [
     {
      "key": "axe-markup",
      "short": "stored copy, markup-only rules",
-     "sites": 28,
-     "with_issue": "14 of 28 (50%)"
+     "sites": 16,
+     "with_issue": "8 of 16 (50%)"
     }
    ]
   },
   {
    "code": "in",
    "name": "Indiana",
-   "sites": 8,
-   "methods": [
-    {
-     "key": "axe-markup",
-     "short": "stored copy, markup-only rules",
-     "sites": 8,
-     "with_issue": "5 of 8"
-    }
-   ]
-  },
-  {
-   "code": "ia",
-   "name": "Iowa",
-   "sites": 8,
-   "methods": [
-    {
-     "key": "axe-markup",
-     "short": "stored copy, markup-only rules",
-     "sites": 8,
-     "with_issue": "4 of 8"
-    }
-   ]
-  },
-  {
-   "code": "ks",
-   "name": "Kansas",
-   "sites": 7,
-   "methods": [
-    {
-     "key": "axe-markup",
-     "short": "stored copy, markup-only rules",
-     "sites": 7,
-     "with_issue": "5 of 7"
-    }
-   ]
-  },
-  {
-   "code": "ky",
-   "name": "Kentucky",
-   "sites": 13,
-   "methods": [
-    {
-     "key": "axe-markup",
-     "short": "stored copy, markup-only rules",
-     "sites": 13,
-     "with_issue": "8 of 13 (62%)"
-    }
-   ]
-  },
-  {
-   "code": "la",
-   "name": "Louisiana",
-   "sites": 12,
-   "methods": [
-    {
-     "key": "axe-markup",
-     "short": "stored copy, markup-only rules",
-     "sites": 12,
-     "with_issue": "6 of 12 (50%)"
-    }
-   ]
-  },
-  {
-   "code": "me",
-   "name": "Maine",
    "sites": 6,
    "methods": [
     {
      "key": "axe-markup",
      "short": "stored copy, markup-only rules",
      "sites": 6,
-     "with_issue": "5 of 6"
+     "with_issue": "3 of 6"
     }
    ]
   },
   {
-   "code": "md",
-   "name": "Maryland",
-   "sites": 12,
-   "methods": [
-    {
-     "key": "axe-markup",
-     "short": "stored copy, markup-only rules",
-     "sites": 12,
-     "with_issue": "10 of 12 (83%)"
-    }
-   ]
-  },
-  {
-   "code": "ma",
-   "name": "Massachusetts",
-   "sites": 11,
-   "methods": [
-    {
-     "key": "axe-markup",
-     "short": "stored copy, markup-only rules",
-     "sites": 11,
-     "with_issue": "7 of 11 (64%)"
-    }
-   ]
-  },
-  {
-   "code": "mi",
-   "name": "Michigan",
-   "sites": 11,
-   "methods": [
-    {
-     "key": "axe-markup",
-     "short": "stored copy, markup-only rules",
-     "sites": 11,
-     "with_issue": "8 of 11 (73%)"
-    }
-   ]
-  },
-  {
-   "code": "mn",
-   "name": "Minnesota",
-   "sites": 17,
-   "methods": [
-    {
-     "key": "axe-markup",
-     "short": "stored copy, markup-only rules",
-     "sites": 17,
-     "with_issue": "8 of 17 (47%)"
-    }
-   ]
-  },
-  {
-   "code": "ms",
-   "name": "Mississippi",
+   "code": "ia",
+   "name": "Iowa",
    "sites": 5,
    "methods": [
     {
@@ -442,15 +338,132 @@
    ]
   },
   {
-   "code": "mo",
-   "name": "Missouri",
-   "sites": 19,
+   "code": "ks",
+   "name": "Kansas",
+   "sites": 4,
    "methods": [
     {
      "key": "axe-markup",
      "short": "stored copy, markup-only rules",
-     "sites": 19,
-     "with_issue": "10 of 19 (53%)"
+     "sites": 4,
+     "with_issue": "4 of 4"
+    }
+   ]
+  },
+  {
+   "code": "ky",
+   "name": "Kentucky",
+   "sites": 10,
+   "methods": [
+    {
+     "key": "axe-markup",
+     "short": "stored copy, markup-only rules",
+     "sites": 10,
+     "with_issue": "6 of 10 (60%)"
+    }
+   ]
+  },
+  {
+   "code": "la",
+   "name": "Louisiana",
+   "sites": 7,
+   "methods": [
+    {
+     "key": "axe-markup",
+     "short": "stored copy, markup-only rules",
+     "sites": 7,
+     "with_issue": "4 of 7"
+    }
+   ]
+  },
+  {
+   "code": "me",
+   "name": "Maine",
+   "sites": 4,
+   "methods": [
+    {
+     "key": "axe-markup",
+     "short": "stored copy, markup-only rules",
+     "sites": 4,
+     "with_issue": "3 of 4"
+    }
+   ]
+  },
+  {
+   "code": "md",
+   "name": "Maryland",
+   "sites": 8,
+   "methods": [
+    {
+     "key": "axe-markup",
+     "short": "stored copy, markup-only rules",
+     "sites": 8,
+     "with_issue": "5 of 8"
+    }
+   ]
+  },
+  {
+   "code": "ma",
+   "name": "Massachusetts",
+   "sites": 9,
+   "methods": [
+    {
+     "key": "axe-markup",
+     "short": "stored copy, markup-only rules",
+     "sites": 9,
+     "with_issue": "6 of 9"
+    }
+   ]
+  },
+  {
+   "code": "mi",
+   "name": "Michigan",
+   "sites": 8,
+   "methods": [
+    {
+     "key": "axe-markup",
+     "short": "stored copy, markup-only rules",
+     "sites": 8,
+     "with_issue": "6 of 8"
+    }
+   ]
+  },
+  {
+   "code": "mn",
+   "name": "Minnesota",
+   "sites": 11,
+   "methods": [
+    {
+     "key": "axe-markup",
+     "short": "stored copy, markup-only rules",
+     "sites": 11,
+     "with_issue": "6 of 11 (55%)"
+    }
+   ]
+  },
+  {
+   "code": "ms",
+   "name": "Mississippi",
+   "sites": 4,
+   "methods": [
+    {
+     "key": "axe-markup",
+     "short": "stored copy, markup-only rules",
+     "sites": 4,
+     "with_issue": "2 of 4"
+    }
+   ]
+  },
+  {
+   "code": "mo",
+   "name": "Missouri",
+   "sites": 11,
+   "methods": [
+    {
+     "key": "axe-markup",
+     "short": "stored copy, markup-only rules",
+     "sites": 11,
+     "with_issue": "7 of 11 (64%)"
     }
    ]
   },
@@ -470,13 +483,13 @@
   {
    "code": "ne",
    "name": "Nebraska",
-   "sites": 4,
+   "sites": 2,
    "methods": [
     {
      "key": "axe-markup",
      "short": "stored copy, markup-only rules",
-     "sites": 4,
-     "with_issue": "3 of 4"
+     "sites": 2,
+     "with_issue": "1 of 2"
     }
    ]
   },
@@ -496,65 +509,65 @@
   {
    "code": "nh",
    "name": "New Hampshire",
-   "sites": 2,
+   "sites": 3,
    "methods": [
     {
      "key": "axe-markup",
      "short": "stored copy, markup-only rules",
-     "sites": 2,
-     "with_issue": "1 of 2"
+     "sites": 3,
+     "with_issue": "1 of 3"
     }
    ]
   },
   {
    "code": "nj",
    "name": "New Jersey",
-   "sites": 14,
+   "sites": 10,
    "methods": [
     {
      "key": "axe-markup",
      "short": "stored copy, markup-only rules",
-     "sites": 14,
-     "with_issue": "10 of 14 (71%)"
+     "sites": 10,
+     "with_issue": "7 of 10 (70%)"
     }
    ]
   },
   {
    "code": "nm",
    "name": "New Mexico",
-   "sites": 9,
+   "sites": 4,
    "methods": [
     {
      "key": "axe-markup",
      "short": "stored copy, markup-only rules",
-     "sites": 9,
-     "with_issue": "8 of 9"
+     "sites": 4,
+     "with_issue": "4 of 4"
     }
    ]
   },
   {
    "code": "ny",
    "name": "New York",
-   "sites": 34,
+   "sites": 39,
    "methods": [
     {
      "key": "axe-markup",
      "short": "stored copy, markup-only rules",
-     "sites": 34,
-     "with_issue": "15 of 34 (44%)"
+     "sites": 39,
+     "with_issue": "26 of 39 (67%)"
     }
    ]
   },
   {
    "code": "nc",
    "name": "North Carolina",
-   "sites": 36,
+   "sites": 24,
    "methods": [
     {
      "key": "axe-markup",
      "short": "stored copy, markup-only rules",
-     "sites": 36,
-     "with_issue": "22 of 36 (61%)"
+     "sites": 24,
+     "with_issue": "14 of 24 (58%)"
     }
    ]
   },
@@ -567,65 +580,26 @@
      "key": "axe-markup",
      "short": "stored copy, markup-only rules",
      "sites": 3,
-     "with_issue": "1 of 3"
+     "with_issue": "2 of 3"
     }
    ]
   },
   {
    "code": "oh",
    "name": "Ohio",
-   "sites": 52,
+   "sites": 33,
    "methods": [
     {
      "key": "axe-markup",
      "short": "stored copy, markup-only rules",
-     "sites": 52,
-     "with_issue": "30 of 52 (58%)"
+     "sites": 33,
+     "with_issue": "22 of 33 (67%)"
     }
    ]
   },
   {
    "code": "ok",
    "name": "Oklahoma",
-   "sites": 8,
-   "methods": [
-    {
-     "key": "axe-markup",
-     "short": "stored copy, markup-only rules",
-     "sites": 8,
-     "with_issue": "5 of 8"
-    }
-   ]
-  },
-  {
-   "code": "or",
-   "name": "Oregon",
-   "sites": 20,
-   "methods": [
-    {
-     "key": "axe-markup",
-     "short": "stored copy, markup-only rules",
-     "sites": 20,
-     "with_issue": "11 of 20 (55%)"
-    }
-   ]
-  },
-  {
-   "code": "pa",
-   "name": "Pennsylvania",
-   "sites": 31,
-   "methods": [
-    {
-     "key": "axe-markup",
-     "short": "stored copy, markup-only rules",
-     "sites": 31,
-     "with_issue": "15 of 31 (48%)"
-    }
-   ]
-  },
-  {
-   "code": "ri",
-   "name": "Rhode Island",
    "sites": 5,
    "methods": [
     {
@@ -637,67 +611,106 @@
    ]
   },
   {
-   "code": "sc",
-   "name": "South Carolina",
-   "sites": 16,
+   "code": "or",
+   "name": "Oregon",
+   "sites": 12,
    "methods": [
     {
      "key": "axe-markup",
      "short": "stored copy, markup-only rules",
-     "sites": 16,
-     "with_issue": "9 of 16 (56%)"
+     "sites": 12,
+     "with_issue": "8 of 12 (67%)"
+    }
+   ]
+  },
+  {
+   "code": "pa",
+   "name": "Pennsylvania",
+   "sites": 21,
+   "methods": [
+    {
+     "key": "axe-markup",
+     "short": "stored copy, markup-only rules",
+     "sites": 21,
+     "with_issue": "13 of 21 (62%)"
+    }
+   ]
+  },
+  {
+   "code": "ri",
+   "name": "Rhode Island",
+   "sites": 4,
+   "methods": [
+    {
+     "key": "axe-markup",
+     "short": "stored copy, markup-only rules",
+     "sites": 4,
+     "with_issue": "3 of 4"
+    }
+   ]
+  },
+  {
+   "code": "sc",
+   "name": "South Carolina",
+   "sites": 12,
+   "methods": [
+    {
+     "key": "axe-markup",
+     "short": "stored copy, markup-only rules",
+     "sites": 12,
+     "with_issue": "7 of 12 (58%)"
     }
    ]
   },
   {
    "code": "sd",
    "name": "South Dakota",
-   "sites": 2,
+   "sites": 1,
    "methods": [
     {
      "key": "axe-markup",
      "short": "stored copy, markup-only rules",
-     "sites": 2,
-     "with_issue": "0 of 2"
+     "sites": 1,
+     "with_issue": "0 of 1"
     }
    ]
   },
   {
    "code": "tn",
    "name": "Tennessee",
-   "sites": 29,
+   "sites": 23,
    "methods": [
     {
      "key": "axe-markup",
      "short": "stored copy, markup-only rules",
-     "sites": 29,
-     "with_issue": "21 of 29 (72%)"
+     "sites": 23,
+     "with_issue": "16 of 23 (70%)"
     }
    ]
   },
   {
    "code": "tx",
    "name": "Texas",
-   "sites": 144,
+   "sites": 110,
    "methods": [
     {
      "key": "axe-markup",
      "short": "stored copy, markup-only rules",
-     "sites": 144,
-     "with_issue": "77 of 144 (53%)"
+     "sites": 110,
+     "with_issue": "68 of 110 (62%)"
     }
    ]
   },
   {
    "code": "ut",
    "name": "Utah",
-   "sites": 16,
+   "sites": 10,
    "methods": [
     {
      "key": "axe-markup",
      "short": "stored copy, markup-only rules",
-     "sites": 16,
-     "with_issue": "8 of 16 (50%)"
+     "sites": 10,
+     "with_issue": "6 of 10 (60%)"
     }
    ]
   },
@@ -717,26 +730,26 @@
   {
    "code": "va",
    "name": "Virginia",
-   "sites": 20,
+   "sites": 9,
    "methods": [
     {
      "key": "axe-markup",
      "short": "stored copy, markup-only rules",
-     "sites": 20,
-     "with_issue": "13 of 20 (65%)"
+     "sites": 9,
+     "with_issue": "7 of 9"
     }
    ]
   },
   {
    "code": "wa",
    "name": "Washington",
-   "sites": 27,
+   "sites": 16,
    "methods": [
     {
      "key": "axe-markup",
      "short": "stored copy, markup-only rules",
-     "sites": 27,
-     "with_issue": "19 of 27 (70%)"
+     "sites": 16,
+     "with_issue": "12 of 16 (75%)"
     }
    ]
   },
@@ -756,40 +769,36 @@
   {
    "code": "wi",
    "name": "Wisconsin",
-   "sites": 14,
+   "sites": 16,
    "methods": [
     {
      "key": "axe-markup",
      "short": "stored copy, markup-only rules",
-     "sites": 14,
-     "with_issue": "8 of 14 (57%)"
-    }
-   ]
-  },
-  {
-   "code": "wy",
-   "name": "Wyoming",
-   "sites": 1,
-   "methods": [
-    {
-     "key": "axe-markup",
-     "short": "stored copy, markup-only rules",
-     "sites": 1,
-     "with_issue": "0 of 1"
+     "sites": 16,
+     "with_issue": "6 of 16 (38%)"
     }
    ]
   }
  ],
  "could_not_check": [
   {
+   "reason": "The stored copy had almost no text (an empty shell, a redirect stub or a script-only page)",
+   "sites": 280
+  },
+  {
+   "reason": "No stored copy of the site was found",
+   "sites": 130
+  },
+  {
    "reason": "The stored copy was an error page or a bot check, not the site",
-   "sites": 26
+   "sites": 16
   }
  ],
- "could_not_check_total": 26,
- "platform_only": 1202,
- "left_out_other_types": 1107,
- "unreadable_files": 0,
+ "could_not_check_total": 426,
+ "platform_only": 2988,
+ "left_out_other_types": 5833,
+ "left_out_sub_sites": 652,
+ "unreadable_files": 1,
  "rule": {
   "standard": "WCAG 2.1 level AA",
   "date_50000_or_more": "April 26, 2027",
@@ -804,7 +813,7 @@
   ],
   [
    "",
-   "How these sites were picked: they are the sites that had a copy in the Common Crawl archive of December 2026 and were in Texas, or serve 50,000 people or more, or run on Drupal. This is not a random sample, so the counts describe these sites and no others."
+   "How these sites were picked: they are sites whose home page had a usable copy in the Common Crawl archive of November or December 2026. Most are in Texas, or serve 50,000 people or more, or run on Drupal. This is not a random sample, so the counts describe these sites and no others."
   ],
   [
    "Which pages",
@@ -828,7 +837,7 @@
   ],
   [
    "Population",
-   "2020 Census counts or county estimates, matched to the registry entry by place name. Unmatched sites are shown as such."
+   "Public tables of city and county population, some of them several years old, and 2020 Census counts for smaller places, matched to the registry entry by place name. A government close to 50,000 people should check its own number. Unmatched sites are shown as such."
   ]
  ],
  "catalogue": {
@@ -843,12 +852,6 @@
    "means": "A screen reader says only \"link\". This is common for image links and icon links, such as social media icons.",
    "fix": "Give each link words: visible text, or alt text on the image inside it, or a label on the icon.",
    "who": "A content editor for page content; your web vendor for menus, headers and footers"
-  },
-  "Lists marked up wrongly": {
-   "kind": "lists",
-   "means": "A screen reader announces the wrong number of items, or does not announce a list at all.",
-   "fix": "Correct the list markup in the template or the page.",
-   "who": "Whoever maintains the site's templates (your web vendor or developer)"
   },
   "Images with no text description": {
    "kind": "images",
@@ -874,10 +877,10 @@
    "fix": "Add text or a label to each button.",
    "who": "Whoever maintains the site's templates (your web vendor or developer)"
   },
-  "Page language not stated": {
-   "kind": "language",
-   "means": "A screen reader may read the page with the wrong pronunciation.",
-   "fix": "Set the page language in the site template (one line, for example lang=\"en\").",
+  "Lists marked up wrongly": {
+   "kind": "lists",
+   "means": "A screen reader announces the wrong number of items, or does not announce a list at all.",
+   "fix": "Correct the list markup in the template or the page.",
    "who": "Whoever maintains the site's templates (your web vendor or developer)"
   },
   "Embedded frames with no title": {
@@ -886,17 +889,17 @@
    "fix": "Add a title to each embedded frame.",
    "who": "A content editor for page content; your web vendor for menus, headers and footers"
   },
+  "Page language not stated": {
+   "kind": "language",
+   "means": "A screen reader may read the page with the wrong pronunciation.",
+   "fix": "Set the page language in the site template (one line, for example lang=\"en\").",
+   "who": "Whoever maintains the site's templates (your web vendor or developer)"
+  },
   "Page has no title": {
    "kind": "title",
    "means": "The browser tab and the screen reader have no name for the page.",
    "fix": "Give every page a title.",
    "who": "A content editor for page content; your web vendor for menus, headers and footers"
-  },
-  "Form fields with a wrong autofill hint": {
-   "kind": "forms",
-   "means": "The browser cannot fill in a person's details for them.",
-   "fix": "Correct the autocomplete value on the field.",
-   "who": "Whoever maintains the site's templates (your web vendor or developer)"
   }
  }
 }
