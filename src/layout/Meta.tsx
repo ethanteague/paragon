@@ -18,9 +18,14 @@ const Meta = ({
   schema = [],
   noindex = false,
 }: IMetaProps) => {
-  const { pathname, basePath } = useRouter();
-  const canonical = `${AppConfig.url}${pathname === '/' ? '' : pathname}/`;
-  const graph = { '@context': 'https://schema.org', '@graph': [organization, ...schema] };
+  const { asPath, basePath } = useRouter();
+  // asPath, not pathname: a page such as /town-check/[town] needs its real address.
+  const path = (asPath.split(/[?#]/)[0] || '').replace(/\/+$/, '');
+  const canonical = `${AppConfig.url}${path}/`;
+  const graph = {
+    '@context': 'https://schema.org',
+    '@graph': [organization, ...schema],
+  };
 
   return (
     <>

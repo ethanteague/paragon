@@ -9,6 +9,7 @@ type ReportFormProps = {
   ask: string;
   lines: string[];
   button: string;
+  organization?: string;
 };
 
 const fieldClass =
@@ -21,11 +22,12 @@ export const ReportForm = ({
   ask,
   lines,
   button,
+  organization = '',
 }: ReportFormProps) => {
   const [fields, setFields] = useState({
     name: '',
     role: '',
-    organization: '',
+    organization,
     email: '',
   });
   const [link, setLink] = useState('');
