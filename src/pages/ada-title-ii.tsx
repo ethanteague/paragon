@@ -73,6 +73,13 @@ const AdaTitleTwo = () => (
       <div className="mt-8 flex flex-wrap gap-3">
         <CheckButton label="Check your home page free" />
       </div>
+      <p className="mt-6 max-w-2xl text-slate-700">
+        Town or county? We ran an automated check on a number of town and county
+        websites.{' '}
+        <Link href="/town-check">
+          <a className={linkClass}>Find your town or county</a>
+        </Link>
+      </p>
     </Block>
 
     <Block className="bg-slate-50 border-y border-slate-200" label="Dates">

@@ -100,6 +100,13 @@ export const Shell = ({
                 </a>
               </Link>
             </p>
+            <p>
+              <Link href="/town-check">
+                <a className="inline-block py-1 hover:underline">
+                  Town website check
+                </a>
+              </Link>
+            </p>
           </div>
           <div>
             <p>

@@ -74,6 +74,14 @@ const Index = () => (
           </a>
         </Link>
       </div>
+      <p className="mt-6 max-w-2xl text-slate-700">
+        Town or county? See what an automated check found on your website.{' '}
+        <Link href="/town-check">
+          <a className="font-medium text-primary-700 underline underline-offset-4">
+            Find your town or county
+          </a>
+        </Link>
+      </p>
     </Block>
 
     <Block className="bg-slate-50 border-y border-slate-200" label="Services">

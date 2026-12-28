@@ -49,6 +49,12 @@ const Check = () => (
               <a className={linkClass}>See what a full check covers</a>
             </Link>
           </p>
+          <p className="mt-4 text-slate-700">
+            Town or county? Your website may have a result already.{' '}
+            <Link href="/town-check">
+              <a className={linkClass}>Find your town or county</a>
+            </Link>
+          </p>
         </div>
       </div>
     </Block>

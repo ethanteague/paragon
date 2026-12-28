@@ -18,6 +18,7 @@ Key facts:
 
 - [Drupal 10 to 11](https://www.paragonsoftwareservice.com/drupal-10/): price, what's included, steps and end of support dates
 - [Free site check](https://www.paragonsoftwareservice.com/check/): accessibility score, failed checks and Drupal version for one page
+- [Town website check](https://www.paragonsoftwareservice.com/town-check/): results of an automated accessibility check of town and county websites, with the method and its limits
 - [ADA web rule](https://www.paragonsoftwareservice.com/ada-title-ii/): the dates, what we check on a Drupal site and what we fix
 - [Texas public sites](https://www.paragonsoftwareservice.com/texas/): a fixed-price accessibility package for Texas public Drupal sites
 - [Drupal 7](https://www.paragonsoftwareservice.com/drupal-7/): what ends on January 5, 2027, what a move takes and how the price works
