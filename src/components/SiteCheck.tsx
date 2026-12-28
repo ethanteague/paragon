@@ -3,6 +3,7 @@ import { FormEvent, useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 
 import { ADA_LARGE_DATE, ADA_SMALL_DATE } from '../content/check';
+import { prices } from '../content/prices';
 import {
   cleanAddress,
   countWords,
@@ -57,7 +58,7 @@ const nextStepFor = (report: Report): NextStep => {
       heading: 'Next step: one flat price for the move to Drupal 11',
       text: [
         "Drupal 7 can't be upgraded in place. The site is rebuilt on Drupal 11 with your content, your files and your web addresses. The move has one flat price, and you get it in writing after a free look at the site.",
-        'After the move, support is $9,600 a year for most sites.',
+        `After the move, support is ${prices.care.amount} a year for most sites.`,
       ],
       href: '/drupal-7',
       link: 'Read about the Drupal 7 move',
@@ -66,7 +67,7 @@ const nextStepFor = (report: Report): NextStep => {
   if (platform.kind === 'drupal' && platform.supported === false) {
     return {
       heading: 'Next step: move to Drupal 11 and stay supported',
-      price: ['$9,600', 'a year'],
+      price: [prices.care.amount, prices.care.after],
       text: [
         "That's a flat price for most sites. It includes the move to Drupal 11, then security updates and fixes for the year. A site with a lot of custom code can cost more, and you get the price in writing before you decide.",
         clean
@@ -82,7 +83,7 @@ const nextStepFor = (report: Report): NextStep => {
       heading: 'Next step: find out which Drupal version you run',
       text: [
         'Send this report and Ethan checks the version by hand. That look is free.',
-        'If the site runs Drupal 10 or older, the move to Drupal 11 with a year of support is $9,600 for most sites.',
+        `If the site runs Drupal 10 or older, the move to Drupal 11 with a year of support is ${prices.care.amount} for most sites.`,
       ],
       href: '/drupal-10',
       link: 'Read about the move to Drupal 11',
@@ -94,7 +95,7 @@ const nextStepFor = (report: Report): NextStep => {
       text: [
         'The automated checks passed on this page. That is a good sign, but it is not a pass. A person still has to test the keyboard, a screen reader, your other pages and your PDF files.',
         platform.kind === 'drupal'
-          ? 'Your Drupal version is supported. Yearly support is $9,600 for most sites, if you want someone to keep it updated.'
+          ? `Your Drupal version is supported. Yearly support is ${prices.care.amount} for most sites, if you want someone to keep it updated.`
           : '',
       ],
       href: '/ada-title-ii',
@@ -106,7 +107,7 @@ const nextStepFor = (report: Report): NextStep => {
       heading: 'Next step: one fixed price to fix these problems',
       text: [
         'Your Drupal version is supported. The failed checks can be fixed in the theme, the menus, the components and the content. You get one fixed price in writing after a free look at the site.',
-        'Fillable PDF forms are $10 a page. Yearly support is $9,600 for most sites.',
+        `Fillable PDF forms are $10 a page. Yearly support is ${prices.care.amount} for most sites.`,
       ],
       href: '/ada-title-ii',
       link: 'See what we check and fix',

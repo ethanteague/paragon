@@ -1,3 +1,5 @@
+import { prices } from './prices';
+
 export const drupalQuestions: [string, string][] = [
   [
     'Is Drupal 10 still supported?',
@@ -5,7 +7,7 @@ export const drupalQuestions: [string, string][] = [
   ],
   [
     'What does a move from Drupal 10 to Drupal 11 cost?',
-    'For most sites we charge $9,600 a year. That includes the move and the support for that year. A site with a lot of custom code can cost more.',
+    `For most sites we charge ${prices.care.amount} a year. That includes the move and the support for that year. A site with a lot of custom code can cost more.`,
   ],
   [
     'Do we have to change our hosting?',

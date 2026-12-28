@@ -7,6 +7,7 @@ import {
   Shell,
   Steps,
 } from '../components/Shell';
+import { prices } from '../content/prices';
 import { drupalSevenQuestions } from '../content/questions';
 import { questions, service } from '../utils/schema';
 
@@ -84,8 +85,8 @@ const DrupalSeven = () => (
             price in writing before you decide.
           </p>
           <p className="mt-3 text-slate-700">
-            After the move, support is $9,600 a year for most sites. You keep
-            your hosting, your code and your content.
+            After the move, support is {prices.care.amount} a year for most
+            sites. You keep your hosting, your code and your content.
           </p>
         </div>
       </div>

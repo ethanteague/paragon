@@ -1,5 +1,6 @@
 import Link from 'next/link';
 
+import { PriceList } from '../components/PriceList';
 import { Questions } from '../components/Questions';
 import {
   Block,
@@ -12,6 +13,7 @@ import {
   Steps,
 } from '../components/Shell';
 import { ADA_LARGE_DATE, ADA_SMALL_DATE } from '../content/check';
+import { prices } from '../content/prices';
 import { texasQuestions } from '../content/questions';
 import { questions, service } from '../utils/schema';
 
@@ -106,11 +108,13 @@ const Texas = () => (
           <Bullets items={included} />
         </div>
         <div>
-          <Heading>Price</Heading>
+          <Heading>Prices</Heading>
+          <PriceList
+            items={[prices.texas, prices.check, prices.fix, prices.care]}
+          />
           <p className="mt-4 text-slate-700">
-            The package has one fixed price for one site. It depends on how many
-            kinds of pages, videos and languages the site has, so we look at it
-            first. You get the price in writing before you decide.
+            The package price is for one site. We look at the site first, and
+            you get the price in writing before you decide.
           </p>
           <p className="mt-3 text-slate-700">
             Fillable PDF forms are $10 a page, and you pay only for forms that

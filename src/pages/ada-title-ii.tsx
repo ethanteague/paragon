@@ -1,5 +1,6 @@
 import Link from 'next/link';
 
+import { PriceList } from '../components/PriceList';
 import { Questions } from '../components/Questions';
 import {
   Block,
@@ -12,6 +13,7 @@ import {
   Steps,
 } from '../components/Shell';
 import { adaDates } from '../content/check';
+import { prices } from '../content/prices';
 import { adaQuestions } from '../content/questions';
 import { questions, service } from '../utils/schema';
 
@@ -127,11 +129,14 @@ const AdaTitleTwo = () => (
     <Block className="bg-slate-50 border-y border-slate-200" label="Price">
       <div className="grid gap-12 md:grid-cols-2">
         <div>
-          <Heading>Price</Heading>
+          <Heading>Prices</Heading>
+          <PriceList
+            items={[prices.check, prices.fix, prices.texas, prices.care]}
+          />
           <p className="mt-4 text-slate-700">
-            The fix has one fixed price. It depends on how many kinds of pages
-            and components your site has, so we look at the site first. You get
-            the price in writing before you decide.
+            The price of the fix depends on how many kinds of pages and
+            components your site has, so we look at the site first. You get the
+            exact price in writing before you decide.
           </p>
           <p className="mt-3 text-slate-700">
             Fillable PDF forms are $10 a page, and you pay only for forms that
@@ -141,10 +146,8 @@ const AdaTitleTwo = () => (
             </Link>
           </p>
           <p className="mt-3 text-slate-700">
-            Yearly support is $9,600 for most sites, with security updates and
-            fixes when something breaks.{' '}
             <Link href="/drupal-10">
-              <a className={linkClass}>Read about yearly support</a>
+              <a className={linkClass}>Read about the care plan</a>
             </Link>
           </p>
         </div>

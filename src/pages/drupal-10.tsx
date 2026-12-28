@@ -11,6 +11,7 @@ import {
   Shell,
   Steps,
 } from '../components/Shell';
+import { prices } from '../content/prices';
 import { drupalQuestions } from '../content/questions';
 import { questions, service } from '../utils/schema';
 
@@ -43,7 +44,7 @@ const dates = [
 
 const DrupalTen = () => (
   <Shell
-    title="Drupal 10 to Drupal 11 upgrade, $9,600 a year | Paragon"
+    title={`Drupal 10 to Drupal 11 upgrade, ${prices.care.amount} a year | Paragon`}
     schema={[
       service({
         name: 'Drupal 10 to Drupal 11 upgrade with yearly support',
@@ -96,7 +97,7 @@ const DrupalTen = () => (
         <div>
           <Heading>Price</Heading>
           <p className="mt-4 text-4xl font-semibold text-slate-900">
-            $9,600{' '}
+            {prices.care.amount}{' '}
             <span className="text-lg font-normal text-slate-600">a year</span>
           </p>
           <p className="mt-3 text-slate-700">
