@@ -3,7 +3,7 @@ import { FormEvent, useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 
 import { ADA_LARGE_DATE, ADA_SMALL_DATE } from '../content/check';
-import { prices } from '../content/prices';
+import { prices, priceWords } from '../content/prices';
 import {
   cleanAddress,
   countWords,
@@ -106,7 +106,9 @@ const nextStepFor = (report: Report): NextStep => {
     return {
       heading: 'Next step: one fixed price to fix these problems',
       text: [
-        'Your Drupal version is supported. The failed checks can be fixed in the theme, the menus, the components and the content. You get one fixed price in writing after a free look at the site.',
+        `Your Drupal version is supported. The failed checks that sit in the theme and templates can be fixed for a fixed price, ${priceWords(
+          prices.fix
+        )}. You get the exact price in writing after a free look at the site.`,
         `Fillable PDF forms are $10 a page. Yearly support is ${prices.care.amount} for most sites.`,
       ],
       href: '/ada-title-ii',
@@ -118,7 +120,9 @@ const nextStepFor = (report: Report): NextStep => {
       heading: 'Next step: let a person look',
       text: [
         'We could not tell what the site runs on. Send this report and Ethan looks by hand. That look is free.',
-        'For a Drupal site, the failed checks can be fixed for one fixed price, which you get in writing first. Fillable PDF forms are $10 a page on any kind of site.',
+        `For a Drupal site, the failed checks that sit in the theme and templates can be fixed for a fixed price, ${priceWords(
+          prices.fix
+        )}, which you get in writing first. Fillable PDF forms are $10 a page on any kind of site.`,
       ],
       href: '/ada-title-ii',
       link: 'See what we check and fix',

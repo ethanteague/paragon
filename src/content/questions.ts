@@ -122,7 +122,7 @@ export const adaQuestions: [string, string][] = [
   ],
   [
     'Do you add an accessibility widget to the site?',
-    "No. The fixes go into your site's own code and content.",
+    "No. The fixes go into your site's own theme and templates.",
   ],
 ];
 
@@ -141,7 +141,7 @@ export const texasQuestions: [string, string][] = [
   ],
   [
     'Our site is in English and Spanish. Do you check both?',
-    'Yes. A page has to say which language each part is in, so a screen reader uses the right voice.',
+    'Yes, when the pages of the check include both. A page has to say which language each part is in, so a screen reader uses the right voice.',
   ],
   [
     'Do you work on sites that are not Drupal?',

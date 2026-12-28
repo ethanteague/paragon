@@ -13,18 +13,16 @@ import {
   Steps,
 } from '../components/Shell';
 import { ADA_LARGE_DATE, ADA_SMALL_DATE } from '../content/check';
-import { prices } from '../content/prices';
+import {
+  fixCovers,
+  prices,
+  quotedSeparately,
+  texasAdds,
+} from '../content/prices';
 import { texasQuestions } from '../content/questions';
 import { questions, service } from '../utils/schema';
 
-const included = [
-  'A check of every kind of page, in English and in Spanish if you have both, with a written plan',
-  'Image descriptions, and titles and transcripts for video',
-  'The right language code on each part of a page',
-  'Keyboard use, focus outlines and tab order',
-  'Contrast, heading order and the size of links and buttons',
-  'A last test of everything, and a list that matches each fix to a line of your checklist',
-];
+const included = [...fixCovers, texasAdds];
 
 const steps = [
   [
@@ -38,7 +36,7 @@ const steps = [
   ['One price in writing', 'You see the price before you decide.'],
   [
     'Fix, then show',
-    'We fix a copy of the site first. Your staff approve the new words. Then the fixes go live.',
+    'We fix a copy of the site first. You get the before and after report and the checklist write-up. Then we check once more.',
   ],
 ];
 
@@ -49,12 +47,12 @@ const Texas = () => (
       service({
         name: 'Accessibility package for Texas public Drupal sites',
         description:
-          'A check of a Drupal site against WCAG 2.1 AA and the fixes that go with it, matched to the checklist of the agency, for one fixed price.',
+          'A fix of the accessibility issues in the theme and templates of one Texas public Drupal site, with a before and after report, one re-check and a write-up against the state checklist, for one fixed price.',
         path: '/texas/',
       }),
       questions(texasQuestions),
     ]}
-    description="A fixed-price accessibility package for Drupal sites of Texas state agencies, public universities and local governments: what we check, what we fix and which rules apply."
+    description="A fixed-price accessibility package for Drupal sites of Texas state agencies, public universities and local governments: what it covers, what is quoted separately and which rules apply."
   >
     <Block className="pt-20 pb-12">
       <h1 className="max-w-3xl text-4xl md:text-5xl font-semibold tracking-tight text-slate-900 leading-tight">
@@ -62,9 +60,9 @@ const Texas = () => (
       </h1>
       <p className="mt-6 max-w-2xl text-lg text-slate-600 leading-relaxed">
         A Texas public website answers to state rules and to the federal ADA web
-        rule. We check your Drupal site against WCAG 2.1 level AA, fix what we
-        find and match each fix to a line of your checklist, for one fixed
-        price.
+        rule. We fix the issues that an automated check and a keyboard walk find
+        in the theme and templates of your Drupal site, and match each fix to a
+        line of the state checklist, for one fixed price.
       </p>
       <div className="mt-8 flex flex-wrap gap-3">
         <CheckButton label="Check your home page free" />
@@ -104,8 +102,16 @@ const Texas = () => (
     <Block label="What you get and price">
       <div className="grid gap-12 md:grid-cols-2">
         <div>
-          <Heading>What the package includes</Heading>
+          <Heading>What the package covers</Heading>
           <Bullets items={included} />
+          <h3 className="mt-8 font-semibold text-slate-900">
+            Quoted separately
+          </h3>
+          <Bullets items={quotedSeparately} />
+          <p className="mt-4 text-slate-700">
+            These are not in the package price. Ask, and you get a price for
+            each in writing.
+          </p>
         </div>
         <div>
           <Heading>Prices</Heading>
@@ -122,10 +128,6 @@ const Texas = () => (
             <Link href="/pdf-forms">
               <a className={linkClass}>Read about PDF forms</a>
             </Link>
-          </p>
-          <p className="mt-3 text-slate-700">
-            Words need your approval. We draft the image descriptions and the
-            transcripts, and your staff check them.
           </p>
         </div>
       </div>
